@@ -1,1 +1,1 @@
-Welcome to the azure-blueprint wiki!
+Public IP
