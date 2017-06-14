@@ -11,7 +11,7 @@ The Update Management solution from OMS is managing windows update. OMS Monitori
 
 **CM-5 (3): The information system prevents the installation of organization-defined software and firmware components without verification that the component has been digitally signed using a certificate that is recognized and approved by the organization. Software and firmware components prevented from installation unless signed with recognized and approved certificates include, for example, software and firmware version updates, patches, service packs, device drivers, and basic input output system (BIOS) updates. Digital signatures and organizational verification of such signatures, is a method of code authentication.**
 
-A group policy object (GPO) is applied to all Windows virtual machines deployed by this Azure Blueprint Solution. The group policy object is using applocker to enforce whitelisting and limit software. The Update Management solution in OMS is used to manage windows update. 
+A group policy object (GPO) is applied to all Windows virtual machines deployed by this Azure Blueprint Solution. The group policy object is using applocker to enforce whitelisting and limit software installation. The Update Management solution in OMS is used to manage windows update. 
 
 **CM-6.a: The organization establishes and documents configuration settings for information technology products employed within the information system using [Assignment: USGCB, CIS, or organizaiton-defined] that reflect the most restrictive mode consistent with operational requirements.**
 
