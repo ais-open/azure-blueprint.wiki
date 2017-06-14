@@ -15,11 +15,15 @@ A group policy object (GPO) is applied to all Windows virtual machines deployed 
 
 **CM-6.a: The organization establishes and documents configuration settings for information technology products employed within the information system using [Assignment: USGCB, CIS, or organizaiton-defined] that reflect the most restrictive mode consistent with operational requirements.**
 
+This Azure Blueprint Solution deploys Azure Automation DSC and group policy object (GPO) to ensure machine configurations with the most restrictive mode consistent based on the operational requirements.
+ 
  NOTE: For consideration: https://docs.microsoft.com/en-us/windows/device-security/windows-security-baselines
 
 **CM-6.b: The organization implements the configuration settings.**
 
 NOTE: For consideration: https://docs.microsoft.com/en-us/windows/device-security/windows-security-baselines (Also see issue #22.)
+This Azure Blueprint Solution deploys Azure Automation DSC. The automation DSC ensures machine configurations with the specific organization-defined configuration.
+
 
 **CM-6.d: The organization monitors and controls changes to the configuration settings in accordance with organizational policies and procedures.**
 
