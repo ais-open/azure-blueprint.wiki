@@ -5,8 +5,8 @@ CP-10 (2)
 
 This request enables the **Automated backup** feature for the IaaS Sql server VM by leveraging the SQL IAAS Agent Extension. The automated backup that uses this feature lets us configure the backup storage location, retention period, and encryption credentials. Read [this link](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sql/virtual-machines-windows-sql-automated-backup ) for more information.
 
-The SQL IAAS Agent Extension can be seen [here](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/preparingSqlServer.json#L163)
-You can configure the parameter
+The SQL IAAS Agent Extension can be seen [here](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/preparingSqlServer.json#L163). 
+You can configure the parameters:
 - Retention Period
 - Storage Account
 - Enable Encryption(this is to enable encryption of the Database backups at rest)
