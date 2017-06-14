@@ -1,4 +1,4 @@
-[link1]()
+[Unique Identifiers](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
 
 [link2]()
 
