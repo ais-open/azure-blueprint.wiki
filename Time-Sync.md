@@ -3,6 +3,10 @@ AU-8.a, AU-8.b, AU-8 (1).a, AU-8 (1).b
 
 ## Implementation and Configuration
 
+Time sync is done by leveraging Azure's Custom Script Extension for Windows. The time sync script is run on every machine within the domain. 
+
+You can view the script [here](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/provisioningHybridworkers.ps1). 
+
 ## Compliance Documentation
 
 **AU-8.a: The information system uses internal system clocks to generate time stamps for audit records.**
