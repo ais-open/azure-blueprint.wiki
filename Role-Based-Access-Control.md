@@ -4,7 +4,7 @@ AC-2 (7).a, AC-3, AC-6, AC-6 (8), AC-6 (10), AU-6 (7), AU-9, AU-9 (4), AU-12 (3)
 ## Implementation and Configuration
 Read more about Role Based Access and Configuration [here](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-what-is).
 
-See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. Also, see how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles)
+See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. Also, see how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
 
 
 
@@ -28,7 +28,7 @@ This Azure Blueprint Solution implements role-based access control to assign use
 
 **AC-6 (10): The information system prevents non-privileged users from executing privileged functions to include disabling, circumventing, or altering implemented security safeguards/countermeasures.**
 
-This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers.
+This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. See how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
 
 **AU-6 (7): The organization specifies the permitted actions for each [Selection (one or more): information system process; role; user] associated with the review, analysis, and reporting of audit information. Organizations specify permitted actions for information system processes, roles, and/or users associated with the review, analysis, and reporting of audit records through account management techniques. Specifying permitted actions on audit information is a way to enforce the principle of least privilege. Permitted actions are enforced by the information system and include, for example, read, write, execute, append, and delete.**
 
