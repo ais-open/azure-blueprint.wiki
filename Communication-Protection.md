@@ -24,7 +24,7 @@ This Azure Blueprint Solution configures resources to communicate using only sec
 
 **SC-23 (1): The information system invalidates session identifiers upon user logout or other session termination.**
 
-Session invalidation is being enforced through Azure Application Gateway - Web Application Firewall (WAF) rules.  The WAF employs an OWASP ruleset, applies cookie affinity per session and performs session timeout after 30 minutes (configurable post deployment to organization specific rules) of inactivity from the client
+Session invalidation is being enforced through Azure Application Gateway - Web Application Firewall (WAF) rules.  The WAF employs an Open Web Application Security Project (OWASP) ruleset, applies cookie affinity per session and performs session timeout after 30 minutes (configurable post deployment to organization specific rules) of inactivity from the client
 
 **SC-23 (3): The information system generates a unique session identifier for each session with organization-defined randomness requirements and recognizes only session identifiers that are system-generated.**
 
