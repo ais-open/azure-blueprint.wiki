@@ -4,6 +4,7 @@ CM-5 (3), CM-6.a, CM-6.b, CM-6.d, CM-6 (1), CM-6 (2), CM-7.a, CM-7.b, SC-7 (12),
 ## Implementation and Configuration 
 
 Baseline configurations for all machines are set through a combination of VM agents, DSC configurations, and Custom Script Extensions. 
+The Update Management solution from OMS is managing windows update. OMS Monitoring agent extension deployed to each Window VMs and a scheduled scan is performed every 24 hour. Each VMs directly connected to your OMS workspace is configured as a Hybrid Runbook Worker to support the patching runbooks. Patching runbook preforms the Microsoft Update or Windows Server Update Services on each VMs daily. 
 
 ## Compliance Documentation
 
