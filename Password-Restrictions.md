@@ -2,7 +2,9 @@
 IA-5.b, IA-5.e, IA-5 (1).a, IA-5 (1).b, IA-5 (1).c, IA-5 (1).d, IA-5 (1).e, IA-5 (1).f, IA-5 (4), IA-5 (7)
 
 ## Implementation and Configuration
-Password Restriction controls are met by applying a domain Group Policy that is applied to every computer in the domain. The domain Group Policy is applied by a PowerShell script deployed through a Windows Azure Custom Script Extension. The script can be found [here](https://github.com/AppliedIS/azure-blueprint/blob/master/postdeploy/setPasswordPolicy.ps1). This provides a set of restrictions for any profiles created after deployment.
+Password Restriction controls are met by applying a domain Group Policy that is applied to every computer in the domain. 
+
+The domain Group Policy is applied by a PowerShell script deployed through a Windows Azure Custom Script Extension. The script can be found [here](https://github.com/AppliedIS/azure-blueprint/blob/master/postdeploy/setPasswordPolicy.ps1). This provides a set of restrictions for any profiles created after deployment.
 
 Validation is done for admin account creation through an PowerShell script that can be found [here](https://github.com/AppliedIS/azure-blueprint/blob/master/predeploy/checkPassword.ps1).
 
