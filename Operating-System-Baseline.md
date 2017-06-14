@@ -13,7 +13,7 @@ The Microsoft Operations Management Suite (OMS)'s alerting feature create alerts
 
 **CM-5 (3): The information system prevents the installation of organization-defined software and firmware components without verification that the component has been digitally signed using a certificate that is recognized and approved by the organization. Software and firmware components prevented from installation unless signed with recognized and approved certificates include, for example, software and firmware version updates, patches, service packs, device drivers, and basic input output system (BIOS) updates. Digital signatures and organizational verification of such signatures, is a method of code authentication.**
 
-A group policy object (GPO) is applied to all Windows virtual machines deployed by this Azure Blueprint Solution. The group policy object is using applocker to enforce whitelisting and limit software installation. The Update Management solution in OMS is used to manage windows update. 
+A group policy object (GPO) is applied to all Windows virtual machines deployed by this Azure Blueprint Solution. The group policy object is using applocker to enforce whitelisting and limit software installation. The Update Management solution in OMS is used to manage windows update. BIOs is not accessible by end users. 
 
 **CM-6.a: The organization establishes and documents configuration settings for information technology products employed within the information system using [Assignment: USGCB, CIS, or organizaiton-defined] that reflect the most restrictive mode consistent with operational requirements.**
 
@@ -57,7 +57,9 @@ NOTE: This requirement extends beyond operating systems (also see above). (Also 
 
 **SC-7 (12): The organization implements [Assignment: organization-defined host-based boundary protection mechanisms] at [Assignment: organization-defined information system components].**
 
-[Virtual machines deployed by this Azure Blueprint Solution are configured with a host-based firewall enabled.] (Also see issue #31.)
+Virtual machines deployed by this Azure Blueprint Solution are configured with a host-based firewall enabled. Network security group (NSG) contains a list of security rules that allow or deny network traffic to resources connected to Azure Virtual Networks. Individual network interfaces (NIC) attached to each virtual machines. 
+
+ (Also see issue #31.)
 
 **SI-2.c: The organization installs security-relevant software and firmware updates within [Assignment: 30 days] of the release of the updates.**
 
