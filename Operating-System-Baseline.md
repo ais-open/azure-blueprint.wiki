@@ -48,9 +48,10 @@ NOTE: For consideration: https://docs.microsoft.com/en-us/windows/device-securit
 The resources deployed by this Azure Blueprint Solution are configured to restrict the use of functions, ports, protocols, and services to provide only the functionality intended. Azure Application Gateway and network security groups are deployed to restrict the use of ports and protocols to only those necessary. The WAF component of the Application Gateway is configured to only accept HTTPS/TLS.
 
 Ports are allowed:
-     Dynamic Ports Range: 49152-65535
-     TCP Ports: 445,25,3389,53,636,3286,3269,88,135,5722,123,464
-     UDP Ports: 389,88,123,464,138,9389,67,2535,137,139
+* Dynamic Ports Range: 49152-65535
+* TCP Ports: 445,25,3389,53,636,3286,3269,88,135,5722,123,464
+* UDP Ports: 389,88,123,464,138,9389,67,2535,137,139
+
 
 NOTE: This requirement extends beyond operating systems (also see above). (Also see issue #22.)
 
