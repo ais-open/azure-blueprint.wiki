@@ -13,7 +13,7 @@ Once the running of the custom script extension is complete, to verify do the be
 
 1)Log into each virtual machine where extension is installed.
 
-2)Once logged in, from the bottom right of the vm screen- check if time zone is "UTC"
+2)Once logged in, from the bottom right of the virtual machine screen- check if time zone is "UTC"
 
 ## Compliance Documentation
 
