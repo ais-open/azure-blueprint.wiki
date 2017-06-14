@@ -38,7 +38,7 @@ This Azure Blueprint Solution implements role-based access control to assign use
 
 Logical access controls are used to protect audit information and tools within this Azure Blueprint Solution from unauthorized access, modification, and deletion. Azure Active Directory enforces approved logical access using Active Directory policies and role-based group memberships. The ability to view audit information and use auditing tools is limited to users that require these permissions.
 
-need to address at the OS-level, for OMS, and anywhere else audit data is available (Also see issues #13, #14.)
+AppLocker is also included as a part of this solution. See this [link](https://technet.microsoft.com/en-us/library/hh831440(v=ws.11).aspx) to read more about AppLocker. Also, see [AppLocker configuration](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/customScriptBaseline.ps1).
 
 **AU-9 (4): The organization authorizes access to management of audit functionality to only organization-defined subset of privileged users.**
 
