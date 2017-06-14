@@ -2,7 +2,11 @@
 AC-2 (7).a, AC-3, AC-6, AC-6 (8), AC-6 (10), AU-6 (7), AU-9, AU-9 (4), AU-12 (3), CM-5
 
 ## Implementation and Configuration
-Read more about Role Based Access and Configuration [here](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-configure)
+Read more about Role Based Access and Configuration [here](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-what-is).
+
+See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. Also, see how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles)
+
+
 
 ## Compliance Documentation
 
@@ -18,13 +22,13 @@ This Azure Blueprint Solution enforces logical access authorizations using role-
 
 This Azure Blueprint Solution implements role-based access control to ensure users are assigned only the privileges explicitly necessary to perform their assigned duties.
 
-**AC-6 (8): The information system prevents [Assignment: organization-defined software] from executing at higher privilege levels than users executing the software.**
+**AC-6 (8): The information system allows the ability to prevent certain users from executing at higher privilege levels than other users executing the software.**
 
-[This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties.]
+This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers.
 
 **AC-6 (10): The information system prevents non-privileged users from executing privileged functions to include disabling, circumventing, or altering implemented security safeguards/countermeasures.**
 
-[This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties.]
+This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers.
 
 **AU-6 (7): The organization specifies the permitted actions for each [Selection (one or more): information system process; role; user] associated with the review, analysis, and reporting of audit information. Organizations specify permitted actions for information system processes, roles, and/or users associated with the review, analysis, and reporting of audit records through account management techniques. Specifying permitted actions on audit information is a way to enforce the principle of least privilege. Permitted actions are enforced by the information system and include, for example, read, write, execute, append, and delete.**
 
@@ -40,9 +44,9 @@ need to address at the OS-level, for OMS, and anywhere else audit data is availa
 
 Azure Active Directory restricts the management of audit functionality to members of the appropriate security groups. Only personnel with a specific need to access the management of audit functionality are granted these permissions within this Azure Blueprint Solution. (Also see issue #14.)
 
-**AU-12 (3): The information system provides the capability for [Assignment: individuals or roles with audit configuration responsibilities] to change the auditing to be performed on [Assignment: all network, data storage, and computing devices] based on [Assignment: organization-defined selectable event criteria] within [Assignment: organization-defined time thresholds].**
+**AU-12 (3): The information system provides the capability for roles with audit configuration responsibilities to change the auditing to be performed on all network, data storage, and computing devices based on organization-defined selectable event criteria within organization-defined time thresholds.**
 
-[need implementation details]
+OMS provides the capability for specific roles with audit configuration responsibilities to configure 
 
 **CM-5: The organization defines, documents, approves, and enforces physical and logical access restrictions associated with changes to the information system.**
 
@@ -50,4 +54,4 @@ Azure Active Directory restricts the management of audit functionality to member
 
 **CM-5 (1): The information system enforces access restrictions and supports auditing of the enforcement actions.**
 
- [NOTE need implementation details; combination of Azure permissions + AD/local account permissions.] (Also see issue #10.)
+ [NOTE need implementation details; a combination of Azure permissions + AD/local account permissions.] (Also see issue #10.)
