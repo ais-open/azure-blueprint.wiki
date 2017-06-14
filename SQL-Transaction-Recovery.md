@@ -29,4 +29,4 @@ To verify if the Automated backup has been enabled for the IaaS Sql Server VM
 
 CP-10 (2): The information system implements transaction recovery for systems that are transaction-based.
 
-This Azure Blueprint Solution installs the SQL IAAS agent extension to each SQL VM in the domain. 
+This Azure Blueprint Solution installs the SQL IAAS agent extension to each SQL VM in the domain with **Automated backup** enabled.
