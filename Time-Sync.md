@@ -5,7 +5,14 @@ AU-8.a, AU-8.b, AU-8 (1).a, AU-8 (1).b
 
 Time sync is done by leveraging Azure's Custom Script Extension for Windows. The time sync script is run on every machine within the domain. 
 
-You can view the script [here](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/provisioningHybridworkers.ps1). 
+The time zone utility tzutil.exe is used to set the time zone for all the machines to UTC. This will also ensure that the time synchronization is maintained.
+
+You can view the script [here](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/settimezonelogsize.ps1). 
+
+Once the running of the custom script extension is complete, to verify do the below
+
+1)Log into each virtual machine where extension is installed.
+2)Once logged in, from the bottom right of the vm screen- check if time zone is "UTC"
 
 ## Compliance Documentation
 
