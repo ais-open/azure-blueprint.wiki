@@ -49,9 +49,10 @@ The resources deployed by this Azure Blueprint Solution are configured to restri
 
 Ports are allowed:
 * Dynamic Ports Range: 49152-65535
-* TCP Ports: 445,25,3389,53,636,3286,3269,88,135,5722,123,464
+* TCP Ports: 443,80,445,25,3389,53,636,3286,3269,88,135,5722,123,464
 * UDP Ports: 389,88,123,464,138,9389,67,2535,137,139
 
+Port denied by default
 
 NOTE: This requirement extends beyond operating systems (also see above). (Also see issue #22.)
 
