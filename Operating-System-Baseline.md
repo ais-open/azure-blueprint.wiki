@@ -3,6 +3,8 @@ CM-5 (3), CM-6.a, CM-6.b, CM-6.d, CM-6 (1), CM-6 (2), CM-7.a, CM-7.b, SC-7 (12),
 
 ## Implementation and Configuration 
 
+Baseline configurations for all machines are set through a combination of VM agents, DSC configurations, and Custom Script Extensions. 
+
 ## Compliance Documentation
 
 **CM-5 (3): The information system prevents the installation of organization-defined software and firmware components without verification that the component has been digitally signed using a certificate that is recognized and approved by the organization. Software and firmware components prevented from installation unless signed with recognized and approved certificates include, for example, software and firmware version updates, patches, service packs, device drivers, and basic input output system (BIOS) updates. Digital signatures and organizational verification of such signatures, is a method of code authentication.**
