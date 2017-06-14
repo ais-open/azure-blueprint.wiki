@@ -6,7 +6,7 @@ Read more about Role Based Access and Configuration [here](https://docs.microsof
 
 See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. Also, see how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
 
-AppLocker is also included as a part of this solution. See this [link](https://technet.microsoft.com/en-us/library/hh831440(v=ws.11).aspx) to read more about AppLocker. Also, see [AppLocker configuration](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/accountmanagementprincipals.ps1).
+AppLocker is also included as a part of this solution. See this [link](https://technet.microsoft.com/en-us/library/hh831440(v=ws.11).aspx) to read more about AppLocker. Also, see [AppLocker configuration](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/customScriptBaseline.ps1).
 
 ## Compliance Documentation
 
