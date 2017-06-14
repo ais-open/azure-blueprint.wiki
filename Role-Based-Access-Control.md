@@ -1,5 +1,5 @@
 #### NIST Controls
-AC-2 (7).a, AC-3, AC-6, AC-6 (8), AC-6 (10), AU-6 (7), AU-9, AU-9 (4), AU-12 (3), CM-5]
+AC-2 (7).a, AC-3, AC-6, AC-6 (8), AC-6 (10), AU-6 (7), AU-9, AU-9 (4), AU-12 (3), CM-5
 
 ## Implementation and Configuration
 Read more about Role Based Access and Configuration [here](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-configure)
