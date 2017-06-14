@@ -6,7 +6,7 @@ Read more about Role Based Access and Configuration [here](https://docs.microsof
 
 See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. Also, see how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
 
-
+AppLocker is also included as a part of this solution. See this [link](https://technet.microsoft.com/en-us/library/hh831440(v=ws.11).aspx) to read more about AppLocker. Also, see [AppLocker configuration](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/accountmanagementprincipals.ps1).
 
 ## Compliance Documentation
 
@@ -30,9 +30,9 @@ This Azure Blueprint Solution implements role-based access control to assign use
 
 This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. See how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
 
-**AU-6 (7): The organization specifies the permitted actions for each [Selection (one or more): information system process; role; user] associated with the review, analysis, and reporting of audit information. Organizations specify permitted actions for information system processes, roles, and/or users associated with the review, analysis, and reporting of audit records through account management techniques. Specifying permitted actions on audit information is a way to enforce the principle of least privilege. Permitted actions are enforced by the information system and include, for example, read, write, execute, append, and delete.**
+**AU-6 (7): The organization should specify the permitted actions for information system process, users associated with the review, analysis, and reporting of audit information. Organizations should specify permitted actions for information system processes, roles, and/or users associated with the review, analysis, and reporting of audit records through account management techniques. Specifying permitted actions on audit information is a way to enforce the principle of least privilege. Permitted actions are enforced by the information system and include, for example, read, write, execute, append, and delete.**
 
- [need implementation details]
+This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. See how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
 
 **AU-9: The information system protects audit information and audit tools from unauthorized access, modification, and deletion.**
 
@@ -40,18 +40,23 @@ Logical access controls are used to protect audit information and tools within t
 
 need to address at the OS-level, for OMS, and anywhere else audit data is available (Also see issues #13, #14.)
 
-**AU-9 (4): The organization authorizes access to management of audit functionality to only [Assignment: organization-defined subset of privileged users].**
+**AU-9 (4): The organization authorizes access to management of audit functionality to only organization-defined subset of privileged users.**
 
 Azure Active Directory restricts the management of audit functionality to members of the appropriate security groups. Only personnel with a specific need to access the management of audit functionality are granted these permissions within this Azure Blueprint Solution. (Also see issue #14.)
 
 **AU-12 (3): The information system provides the capability for roles with audit configuration responsibilities to change the auditing to be performed on all network, data storage, and computing devices based on organization-defined selectable event criteria within organization-defined time thresholds.**
 
-OMS provides the capability for specific roles with audit configuration responsibilities to configure 
+OMS provides the capability for specific roles with audit configuration responsibilities to configure auditing policies and restrictions. This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. See how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
 
 **CM-5: The organization defines, documents, approves, and enforces physical and logical access restrictions associated with changes to the information system.**
 
- [NOTE need implementation details; combination of Azure permissions + AD/local account permissions.]
+This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. See how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
+
+AppLocker is also included as a part of this solution. See this [link](https://technet.microsoft.com/en-us/library/hh831440(v=ws.11).aspx) to read more about AppLocker. Also, see [AppLocker configuration](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/accountmanagementprincipals.ps1).
+
 
 **CM-5 (1): The information system enforces access restrictions and supports auditing of the enforcement actions.**
 
- [NOTE need implementation details; a combination of Azure permissions + AD/local account permissions.] (Also see issue #10.)
+This Azure Blueprint Solution implements role-based access control to assign users only the privileges explicitly necessary to perform their assigned duties. See [this link](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) for predefined roles that Azure offers. See how to configure [custom roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-control-custom-roles).
+
+AppLocker is also included as a part of this solution. See this [link](https://technet.microsoft.com/en-us/library/hh831440(v=ws.11).aspx) to read more about AppLocker. Also, see [AppLocker configuration](https://raw.githubusercontent.com/AppliedIS/azure-blueprint/master/postdeploy/accountmanagementprincipals.ps1).
