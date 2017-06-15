@@ -39,6 +39,6 @@ This Azure Blueprint Solution deploys an Azure Key Vault. Azure Key Vault helps 
 
 Azure Key Vault is used to store cryptographic keys and secrets used in this Azure Blueprint Solution. Key Vault streamlines the key management process for keys that access and encrypt data.
 
-**SC-12 (2): The organization produces, controls, and distributes symmetric cryptographic keys using [Selection: NIST FIPS-compliant] key management technology and processes.** 
+**SC-12 (2): The organization produces, controls, and distributes symmetric cryptographic keys using NIST FIPS-compliant key management technology and processes.** 
 
 Azure Key Vault is used to produce, control, and distribute cryptographic keys. Azure Key Vault can generate keys using a FIPS 140-2 level 2 hardware security module (HSM) key generation capability. Keys are stored and managed within securely encrypted containers within Azure Key Vault.
