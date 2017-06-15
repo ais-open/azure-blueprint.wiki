@@ -12,7 +12,7 @@ You can view and configure the script [here](https://github.com/AppliedIS/azure-
 
 All users account types implemented by this Azure Blueprint Solution (see AC-2.a) are configured to be disable after 35 days of inactivity.
 
-**AC-7.a: The information system enforces a limit of [Assignment: not more than three] consecutive invalid logon attempts by a user during a [Assignment: 15 minute time period].**
+**AC-7.a: The information system enforces a limit of [Assignment: not more than three] consecutive invalid logon attempts by a user during a 15 minute time period.**
 
 The Azure portal limits consecutive invalid logon attempts by users. An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy limits consecutive invalid logon attempts by users to not more than three within a 15 minute period.
 
