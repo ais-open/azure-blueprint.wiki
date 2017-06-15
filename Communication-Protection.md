@@ -14,7 +14,7 @@ Auzre portal, remote desktop connection, and web application sessions are protec
 
 SI-8 (1) implementation satisfies this control requirement.
 
-**SC-8 (1): The information system implements cryptographic mechanisms to [Selection: prevent unauthorized disclosure of information and detect changes to information] during transmission unless otherwise protected by organization-defined alternative physical safeguards.**
+**SC-8 (1): The information system implements cryptographic mechanisms to prevent unauthorized disclosure of information and detect changes to information during transmission unless otherwise protected by organization-defined alternative physical safeguards.**
 
 This Azure Blueprint Solution configures resources to communicate using only secure protocols. The WAF component of the Application Gateway is configured to accept communicators from external uses over HTTPS/TLS and communicate with the backend pool only over HTTPS/TLS. Similarly, the SQL Database is configured to communicate only over HTTPS/TLS.
 
