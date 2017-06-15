@@ -21,13 +21,9 @@ Once the running of the custom script extension is complete, to verify do the be
 
 Resources deployed by this Azure Blueprint Solution use internal system clocks to generate time stamps for audit records.
 
-NOTE: Need to address all components that generate audit records.
-
 **AU-8.b: The information system records time stamps for audit records that can be mapped to Coordinated Universal Time (UTC) or Greenwich Mean Time (GMT) and meets organization-defined granularity of time measurement (one second).**
 
 Resources deployed by this Azure Blueprint Solution use internal system clocks to generate time stamps for audit records. Time stamps are recorded in UTC.
-
-NOTE: Need to address all components that generate audit records.
 
 **AU-8 (1).a: The information system compares the internal information system clocks at least hourly with http://tf.nist.gov/tf-cgi/servers.cgi.**
 
