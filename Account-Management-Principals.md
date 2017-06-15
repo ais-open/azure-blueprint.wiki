@@ -8,28 +8,28 @@ You can view and configure the script [here](https://github.com/AppliedIS/azure-
 
 ## Compliance Documentation
 
-**AC-2 (3): The information system automatically disables inactive accounts after 35 days for user accounts].**
+**AC-2 (3): The information system automatically disables inactive accounts after 35 days for user accounts.**
 
-All users account types implemented by this Azure Blueprint Solution (see AC-2.a) are configured to be disable after 35 days of inactivity.
+All users account types implemented by this Azure Blueprint Solution (see AC-2.a) are configured to be disabled after 35 days of inactivity.
 
 **AC-7.a: The information system enforces a limit of fewer than three consecutive invalid logon attempts by a user during a 15 minute time period.**
 
-The Azure portal limits consecutive invalid logon attempts by users. An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy limits consecutive invalid logon attempts by users to not more than three within a 15 minute period.
+The Azure portal limits consecutive invalid logon attempts by users. An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy limits consecutive invalid logon attempts by users to no greater than 3 attempts within a 15 minute period.
 
-**AC-7.b: The information system automatically [Selection: locks the account/node for a minimum of three hours; locks the account/node until released by an administrator; delays next logon prompt according to organization-defined delay algorithm when the maximum number of unsuccessful attempts is exceeded.**
+**AC-7.b: The information system automatically locks the account/node for a minimum of three hours when the maximum number of unsuccessful attempts is exceeded.**
 
-The Azure portal locks accounts after [...] consecutive invalid logon attempts by users. An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy locks accounts for three hours after three consecutive invalid logon attempts by users.
+The Azure portal locks accounts after 3 consecutive invalid logon attempts by users. An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy locks accounts for three hours after three consecutive invalid logon attempts by users.
 
-**AC-8.a: The information system displays to users [Assignment: organization-defined system use notification message or banner] before granting access to the system.**
+**AC-8.a: The information system displays to users an organization-defined system use notification message before granting access to the system.**
 
-An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements a system use notification that is displayed to users prior to login. NOTE: This solution will implement an example notification banner that the customer will customize to meet their organization requirements e.g., "Sample system use notification. Customer must edit this text to comply with customer organization and/or regulatory body requirements."
+An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements a system use notification that is displayed to users prior to login. This solution will implement an example notification banner that the customer will customize to meet their organization requirements e.g., "Sample system use notification. Customer must edit this text to comply with customer organization and/or regulatory body requirements."
 
 
 **AC-8.b: The information system retains the notification message or banner on the screen until users acknowledge the usage conditions and take explicit actions to log on to or further access the information system.**
 
 An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements a system use notification that is displayed to users prior to logon. The user must acknowledge the notification in order to log in.
 
-**AC-10: The information system limits the number of concurrent sessions for each [Assignment: organization-defined account and/or account type] to [Assignment: three sessions for privileged accounts; two sessions for non-privileged accounts].**
+**AC-10: The information system limits the number of concurrent sessions for each organization-defined account and/or account type to three sessions for privileged accounts; two sessions for non-privileged accounts.**
 
 An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements concurrent session restrictions (three sessions for privileged accounts two sessions for non-privileged accounts).
 
@@ -43,7 +43,7 @@ An operating system policy is implemented for virtual machines deployed by this 
 
 **AC-11 (1): The information system conceals, via the session lock, information previously visible on the display with a publicly viewable image.**
 
-[An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements an inactivity session lock. The session lock conceals information previously visible.
+An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements an inactivity session lock. The session lock conceals information previously visible.
 
 **AC-12: The information system automatically terminates a user session after organization-defined conditions or trigger events requiring session disconnec.**
 
