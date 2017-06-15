@@ -41,7 +41,7 @@ This Azure Blueprint Solution implements the OMS Security and Audit Solution's I
 
 This Azure Blueprint Solution implements Azure Active Directory Privileged Identity Management. Privileged Identity Management enables account managers to manage, control, and monitor privileged access.
 
-** Not yet available in Azure Gov*
+**Not yet available in Azure Gov*
 
 **AC-17 (1): The information system monitors and controls remote access methods.**
 
@@ -60,7 +60,7 @@ Audit capability for this Azure Blueprint Solution is provided by Microsoft’s 
 
 This is generally built-in capability. This Azure Blueprint Solution relies on built-in audit capabilities of Windows Server, SQL Database, and Azure. These audit solutions capture audit records with sufficient detail to satisfy the requirements of this control.
 
-**AU-12.a: The information system provides audit record generation capability for the auditable events defined in AU-2 a.
+**AU-12.a: The information system provides audit record generation capability for the auditable events defined in AU-2 a.**
 
 Microsoft’s Operation Management Suite (OMS) is used with the Security and Audit solution to collect the auditable events defined in AU-02 from information system components. OMS’s Security and Audit solution is used by organization-defined personnel to define which auditable events are collected from specific devices.
 
