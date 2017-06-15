@@ -63,7 +63,7 @@ A group policy object (GPO) is applied to all Windows virtual machines deployed 
 
 **IA-5 (1).f: The information system, for password-based authentication, allows the use of a temporary password for system logins with an immediate change to a permanent password.**
  
-[NOTE: need to add implementation details if we deploy any temporary passwords (we should try to avoid doing this).]
+This solution does not implement the use of temporary passwords.
 
 **IA-5 (4): The organization employs automated tools to determine if password authenticators are sufficiently strong to satisfy organization-defined requirements. This control enhancement focuses on the creation of strong passwords and the characteristics of such passwords (e.g., complexity) prior to use.** 
 
