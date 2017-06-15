@@ -29,7 +29,7 @@ Resources deployed by this Azure Blueprint Solution use internal system clocks t
 
 NOTE: Need to address all components that generate audit records.
 
-**AU-8 (1).a: The information system compares the internal information system clocks at least hourly with http://tf.nist.gov/tf-cgi/servers.cgi].**
+**AU-8 (1).a: The information system compares the internal information system clocks at least hourly with http://tf.nist.gov/tf-cgi/servers.cgi.**
 
 Resources deployed by this Azure Blueprint Solution use internal system clocks to generate time stamps for audit records. Internal system clocks are configured to sync with an authoritative time source each hour.
 
