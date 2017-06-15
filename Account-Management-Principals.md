@@ -31,9 +31,9 @@ An operating system policy is implemented for virtual machines deployed by this 
 
 **AC-10: The information system limits the number of concurrent sessions for each [Assignment: organization-defined account and/or account type] to [Assignment: three sessions for privileged accounts; two sessions for non-privileged accounts].**
 
-[An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements concurrent session restrictions (three sessions for privileged accounts two sessions for non-privileged accounts).]
+An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements concurrent session restrictions (three sessions for privileged accounts two sessions for non-privileged accounts).
 
-**AC-11.a: The information system prevents further access to the system by initiating a session lock after [Assignment: 15 minutes] of inactivity or upon receiving a request from a user.**
+**AC-11.a: The information system prevents further access to the system by initiating a session lock after 15 minutes of inactivity or upon receiving a request from a user.**
 
 An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements an inactivity session lock. Users may manually initiate the lock.
 
@@ -45,18 +45,18 @@ An operating system policy is implemented for virtual machines deployed by this 
 
 [An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements an inactivity session lock. The session lock conceals information previously visible.
 
-**AC-12: The information system automatically terminates a user session after [Assignment: organization-defined conditions or trigger events requiring session disconnect].**
+**AC-12: The information system automatically terminates a user session after organization-defined conditions or trigger events requiring session disconnec.**
 
-NOTE: FedRAMP does not provide conditions to trigger a session disconnect; possible implementations include RDP session inactivity. [TBD: An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements session termination after a period of inactivity.
+FedRAMP does not provide conditions to trigger a session disconnect; possible implementations include RDP session inactivity. An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy implements session termination after a period of inactivity.
 
-**AC-12 (1).a: The information system provides a logout capability for user-initiated communications sessions whenever authentication is used to gain access to [Assignment: organization-defined information resources].**
+**AC-12 (1).a: The information system provides a logout capability for user-initiated communications sessions whenever authentication is used to gain access to organization-defined information resources.**
 
 The Azure portal and virtual machine operating systems deployed by this Azure Blueprint Solution enable uses to initiate a logout.
 
 **AC-12 (1).b: The information system displays an explicit logout message to users indicating the reliable termination of authenticated communications sessions.**
 
-[The Azure portal and virtual machine operating systems deployed by this Azure Blueprint Solution enable uses to initiate a logout. The logout process provides indication to the users that the session has been terminated.]
+The Azure portal and virtual machine operating systems deployed by this Azure Blueprint Solution enable uses to initiate a logout. The logout process provides an indication to the users that the session has been terminated.
 
-**IA-5.e: The organization manages information system identifiers by disabling the identifier after [Assignment: 35 days of inactivity].**
+**IA-5.e: The organization manages information system identifiers by disabling the identifier after 35 days of inactivity.**
 
-[All accounts within Azure Active Directory are configured to automatically be disabled after 35 days of inactivity.]
+All accounts within Azure Active Directory are configured to automatically be disabled after 35 days of inactivity.
