@@ -1,4 +1,5 @@
-# Audit system failure (action / alerts) [AU-5.a, AU-5.b, AU-5 (2)]
+#### NIST Controls
+AU-5.a, AU-5.b, AU-5 (2)
 
 ## Implementation and Configuration
 Auditing for system failure with actions and alerts is primarily handled by the [Operational Management Suite (OMS)](https://docs.microsoft.com/en-us/azure/operations-management-suite/).
