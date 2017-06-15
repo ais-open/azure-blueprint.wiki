@@ -1,11 +1,16 @@
 #### NIST Controls
+##### FedRamp Requirements
 AC-2.g, AC-2 (1), AC-2 (4), AC-2 (7).b, AC-2 (12).a, AC-2 (12).b, AC-6 (9), AC-17 (1), AU-2.a, AU-2.d, AU-3, AU-12.a, AU-12.b, AU-12.c, CM-5 (1)
+
+##### Audit Storage Capacity
+AU-4, AU-4 (1), AU-5 (1), AU-11
 
 ## Implementation and Configuration
 
 See the deployment templates for [provisioning OMS](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/provisioningAutoAccOMSWorkspace) and the [OMS Monitoring Agent](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/pprovisioningOMSMonitoring.json).
 
 Also, read more about [Federal Compliance with OMS](https://docs.microsoft.com/en-us/azure/azure-government/documentation-government-plan-compliance).
+
 ## Known Issues
 
 
@@ -75,4 +80,20 @@ Microsoft’s Operation Management Suite (OMS) is used with the Security and Aud
 **CM-5 (1): The information system enforces access restrictions and supports auditing of the enforcement actions.**
 
 Microsoft’s Operation Management Suite (OMS) is used with the Security and Audit solution and Active Directory to enforce logical access restrictions via security group memberships. Actions performed by these security groups are audited by OMS.
+
+**AU-4: The organization allocates audit record storage capacity in accordance with organization-defined audit record storage requirements.** 
+
+This control is related to AU-11, which requires audit records be retained for 1 year. This is accomplished by offloading audit data to OMS for that retention period. Local audit storage capacity is configured accordingly; OMS audit storage capacity can be configured to retain for a minimum of 1 year. (Also see issue #16.)
+
+**AU-4 (1): The information system off-loads audit records at an organization-defined frequency onto a different system or media than the system being audited.**
+ 
+This Azure Blueprint Solution forwards audit records to OMS (Also see issue #16.)
+
+**AU-5 (1): The information system provides a warning to organization-defined personnel, roles, and/or locations within an organization-defined time period (real-time) when allocated audit record storage volume reaches an organization-defined percentage (90%) of repository maximum audit record storage capacity.** 
+
+Microsoft’s Operation Management Suite (OMS) is used with the Security and Audit solution to alert organization defined personnel of audit processing failures. (Also see issue #16.)
+
+**AU-11: The organization retains audit records for [Assignment: at least one year] to provide support for after-the-fact investigations of security incidents and to meet regulatory and organizational information retention requirements.**
+
+This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provides monitoring services for OMS by collecting data from managed resources into a central repository. Once collected, the data retained for one year per Log Analytics configuration (Also see issue #16.)
 
