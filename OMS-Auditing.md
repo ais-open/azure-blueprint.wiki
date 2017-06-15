@@ -12,7 +12,7 @@ See the deployment templates for [provisioning OMS](https://github.com/AppliedIS
 
 **AC-2.g: The organization monitors the use of information system accounts.**  
 
-This Azure Blueprint Solution implements the OMS Security and Audit Solution's Identity and Access Dashboard. This dashboard enable account managers to monitor access and use events on all deployed resources. Read more [here](https://docs.microsoft.com/en-us/azure/operations-management-suite/oms-security-monitoring-resources)
+This Azure Blueprint Solution implements the OMS Security and Audit Solution's Identity and Access Dashboard. This dashboard enable account managers to monitor access and use events on all deployed resources. Read more [here](https://docs.microsoft.com/en-us/azure/operations-management-suite/oms-security-monitoring-resources).
 
 
 **AC-2 (1): The organization employs automated mechanisms to support the management of information system accounts. The use of automated mechanisms can include, for example: using email or text messaging to automatically notify account managers when users are terminated or transferred; using the information system to monitor account usage; and using telephonic notification to report atypical system account usage.**
