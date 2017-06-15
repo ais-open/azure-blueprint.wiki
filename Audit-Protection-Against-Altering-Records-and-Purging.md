@@ -1,6 +1,8 @@
 #### NIST Controls
  AU-9, AU-9 (3)
 
+## Implementation and Configuration
+
 ## Compliance Documentation
 
 **AU-9: The information system protects audit information and audit tools from unauthorized access, modification, and deletion.**
