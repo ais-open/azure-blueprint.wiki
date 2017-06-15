@@ -8,10 +8,10 @@ Unique user identifiers are never reused. This is enforced by Azure Active Direc
 
 ## Compliance Documentation
 
-IA-2: The information system uniquely identifies and authenticates organizational users (or processes acting on behalf of organizational users). 
+**IA-2: The information system uniquely identifies and authenticates organizational users (or processes acting on behalf of organizational users)**. 
 
 Accounts created by this Azure Blueprint Solution have unique identifiers. Built-in accounts with non-unique identifiers are disabled or removed.
 
-IA-4.d: The organization manages information system identifiers by preventing reuse of identifiers for at least two years.
+**IA-4.d: The organization manages information system identifiers by preventing reuse of identifiers for at least two years.**
 
 Unique user identifiers are never reused (at least for two years). This is enforced by Azure Active Directory / Active Directory / Windows Server.
