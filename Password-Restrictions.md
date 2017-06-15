@@ -6,7 +6,7 @@ Password Restriction controls are met by applying a domain Group Policy that is 
 
 The domain Group Policy is applied by a PowerShell script deployed through a Windows Azure Custom Script Extension. The script can be found [here](https://github.com/AppliedIS/azure-blueprint/blob/master/postdeploy/setPasswordPolicy.ps1). This provides a set of restrictions for any profiles created after deployment.
 
-Validation is done for admin account creation through an PowerShell script that can be found [here](https://github.com/AppliedIS/azure-blueprint/blob/master/predeploy/checkPassword.ps1).
+Validation is done for admin account creation through an PowerShell script that can be found [here](https://github.com/AppliedIS/azure-blueprint/blob/master/predeploy/Orchestration_InitialSetup.ps1).
 
 ### Group Domain Policy
 - Configurations to the Group Domain Policy must be made in [setPasswordPolicy.ps1](https://github.com/AppliedIS/azure-blueprint/blob/master/postdeploy/setPasswordPolicy.ps1)).
