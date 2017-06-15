@@ -10,7 +10,7 @@ AC-17 (2), SC-8, SC-8 (1), SC-23, SC-23 (1), SC-23 (3)
 
 Auzre portal, remote desktop connection, and web application sessions are protected by cryptographic mechanisms. (Also see issue #33.)
 
-**SC-8: The information system protects the confidentiality and integrity of transmitted information. 
+**SC-8: The information system protects the confidentiality and integrity of transmitted information.** 
 
 SI-8 (1) implementation satisfies this control requirement.
 
@@ -20,7 +20,7 @@ This Azure Blueprint Solution configures resources to communicate using only sec
 
 **SC-23: The information system protects the authenticity of communications sessions. This control addresses communications protection at the session, versus packet level (e.g., sessions in service-oriented architectures providing web-based services) and establishes grounds for confidence at both ends of communications sessions in ongoing identities of other parties and in the validity of information transmitted. Authenticity protection includes, for example, protecting against man-in-the-middle attacks/session hijacking and the insertion of false information into sessions.** 
 
-This Azure Blueprint Solution configures resources to communicate using only secure protocols between the client and the Azure Application Gateway. The WAF component of the Application Gateway is configured to accept communicators from external uses over HTTPS/TLS and communicate with the backend pool only over HTTPS/TLS. Similarly, the SQL Database is configured to communicate only over HTTPS/TLS.
+This Azure Blueprint Solution configures resources to communicate using only secure protocols between the client and the Azure Application Gateway. The WAF component of the Application Gateway is configured to accept communicators from external users over HTTPS/TLS and communicate with the backend pool only over HTTPS/TLS. Similarly, the SQL Database is configured to communicate only over HTTPS/TLS.
 
 **SC-23 (1): The information system invalidates session identifiers upon user logout or other session termination.**
 
