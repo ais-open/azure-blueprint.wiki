@@ -2,7 +2,7 @@
 AC-2 (3), AC-7.a, AC-7.b, AC-8.a, AC-8.b, AC-10, AC-11.a, AC-11.b, AC-11 (1), AC-12, AC-12 (1).a, AC-12 (1).b, IA-4.e
 
 ## Implementation and Configuration
-Account management principals are set by applying an operating system policy to all computers in the domain by leveraging a [Custom Script Extension](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/classic/extensions-customscript).
+Account management principals are set by applying an operating system policy to all computers in a domain by leveraging a [Custom Script Extension](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/classic/extensions-customscript).
 
 You can view and configure the script [here](https://github.com/AppliedIS/azure-blueprint/blob/master/postdeploy/accountmanagementprincipals.ps1).
 
