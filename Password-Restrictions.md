@@ -49,19 +49,19 @@ A group policy object (GPO) is applied to all Windows virtual machines deployed 
  
 *Change entropy is not supported. *
 
-**IA-5 (1).c: The information system, for password-based authentication, stores and transmits only cryptographically-protected passwords.**
+**IA-5 (1).c: The information system, for password-based authentication, stores and transmits only cryptographically protected passwords.**
 
 Azure Directory is used to ensure that all passwords are cryptographically protected while stored and transmitted. Passwords stored by Active Directory and locally on deployed Windows virtual machines are automatically hashed as part of built-in security functionality. All authentication sessions (e.g., RDP) protect authenticator content when transmitted.
 
-**IA-5 (1).d: The information system, for password-based authentication, enforces password minimum and maximum lifetime restrictions of one-day minimum, sixty-day maximum. 
+**IA-5 (1).d: The information system, for password-based authentication, enforces password minimum and maximum lifetime restrictions of one-day minimum, sixty-day maximum.** 
 
 A group policy object (GPO) is applied to all Windows virtual machines deployed by this Azure Blueprint Solution. The group policy object is customized to enforce restrictions on passwords that enforce minimum (1 day) and maximum (60 days) lifetime restrictions for local accounts and AD accounts.
 
-**IA-5 (1).e: The information system, for password-based authentication, prohibits password reuse for [Assignment: 24] generations.**
+**IA-5 (1).e: The information system, for password-based authentication, prohibits password reuse for 24 generations.**
 
 A group policy object (GPO) is applied to all Windows virtual machines deployed by this Azure Blueprint Solution. The group policy object is customized to enforce restrictions on reuse conditions (24 passwords) for local accounts and AD accounts.
 
-**IA-5 (1).f: The information system, for password-based authentication, allows the use of a temporary password for system logons with an immediate change to a permanent password.**
+**IA-5 (1).f: The information system, for password-based authentication, allows the use of a temporary password for system logins with an immediate change to a permanent password.**
  
 [NOTE: need to add implementation details if we deploy any temporary passwords (we should try to avoid doing this).]
 
