@@ -8,15 +8,15 @@ You can view and configure the script [here](https://github.com/AppliedIS/azure-
 
 ## Compliance Documentation
 
-**AC-2 (3): The information system automatically disables inactive accounts after [Assignment: 35 days for user accounts].**
+**AC-2 (3): The information system automatically disables inactive accounts after 35 days for user accounts].**
 
 All users account types implemented by this Azure Blueprint Solution (see AC-2.a) are configured to be disable after 35 days of inactivity.
 
-**AC-7.a: The information system enforces a limit of [Assignment: not more than three] consecutive invalid logon attempts by a user during a 15 minute time period.**
+**AC-7.a: The information system enforces a limit of fewer than three consecutive invalid logon attempts by a user during a 15 minute time period.**
 
 The Azure portal limits consecutive invalid logon attempts by users. An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy limits consecutive invalid logon attempts by users to not more than three within a 15 minute period.
 
-**AC-7.b: The information system automatically [Selection: locks the account/node for an [Assignment: a minimum of three hours]; locks the account/node until released by an administrator; delays next logon prompt according to [Assignment: organization-defined delay algorithm]] when the maximum number of unsuccessful attempts is exceeded.**
+**AC-7.b: The information system automatically [Selection: locks the account/node for a minimum of three hours; locks the account/node until released by an administrator; delays next logon prompt according to organization-defined delay algorithm when the maximum number of unsuccessful attempts is exceeded.**
 
 The Azure portal locks accounts after [...] consecutive invalid logon attempts by users. An operating system policy is implemented for virtual machines deployed by this Azure Blueprint Solution. The policy locks accounts for three hours after three consecutive invalid logon attempts by users.
 
