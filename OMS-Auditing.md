@@ -50,7 +50,7 @@ This Azure Blueprint Solution provides remote access to the information system t
 
 **AU-2.a: The organization determines that the information system is capable of auditing the following events: successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, and system events. For web applications: all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.**
 
- NOTE: For this control, we need only to verify and document that the various components that make up this architecture support auditing these event types. [Audit capability for this Azure Blueprint Solution is provided by…]
+Audit capability for this Azure Blueprint Solution is provided by Microsoft’s Operation Management Suite (OMS).
 
 **AU-2.d: The organization determines that the following events are to be audited within the information system: [Assignment: organization-defined audited events (the subset of the auditable events defined in AU-2 a.) along with the frequency of (or situation requiring) auditing for each identified event].**
 
@@ -58,17 +58,19 @@ NOTE: For this control, we need to state the subset of events that the audit com
 
 **AU-3: The information system generates audit records containing information that establishes what type of event occurred, when the event occurred, where the event occurred, the source of the event, the outcome of the event, and the identity of any individuals or subjects associated with the event.**
 
- NOTE: This is generally built-in capability. [This Azure Blueprint Solution relies on built-in audit capabilities of Windows Server, SQL Database, and Azure. These audit solutions capture audit records with sufficient detail to satisfy the requirements of this control.
+This is generally built-in capability. This Azure Blueprint Solution relies on built-in audit capabilities of Windows Server, SQL Database, and Azure. These audit solutions capture audit records with sufficient detail to satisfy the requirements of this control.
 
-**AU-12.a: The information system provides audit record generation capability for the auditable events defined in AU-2 a. at [Assignment: all information system components where audit capability is deployed/available]. [The following resources deployed by this Azure Blueprint Solution generate audit records: TBD]**
+**AU-12.a: The information system provides audit record generation capability for the auditable events defined in AU-2 a.
 
-**AU-12.b: The information system allows [Assignment: organization-defined personnel or roles] to select which auditable events are to be audited by specific components of the information system.**
+Microsoft’s Operation Management Suite (OMS) is used with the Security and Audit solution to collect the auditable events defined in AU-02 from information system components. OMS’s Security and Audit solution is used by organization-defined personnel to define which auditable events are collected from specific devices.
 
-[The configuration of events selected to be audited by resources deployed by this Azure Blueprint Solution can be configured by [...]]
+**AU-12.b: The information system allows organization-defined personnel to select which auditable events are to be audited by specific components of the information system.**
+
+Microsoft’s Operation Management Suite (OMS) is used with the Security and Audit solution to collect the auditable events defined in AU-02 from information system components. OMS’s Security and Audit solution is used by organization-defined personnel to define which auditable events are collected from specific devices.
 
 **AU-12.c: The information system generates audit records for the events defined in AU-2 d. with the content defined in AU-3.**
 
- [The following resources deployed by this Azure Blueprint Solution generate audit records in accordance with the parameters defined in AU-2.d and AU-3: TBD]
+Microsoft’s Operation Management Suite (OMS) is used with the Security and Audit solution to collect the auditable events defined in AU-02 from information system components. OMS’s Security and Audit solution is used by organization-defined personnel to define which auditable events are collected from specific devices.
 
 **CM-5 (1): The information system enforces access restrictions and supports auditing of the enforcement actions.**
 
