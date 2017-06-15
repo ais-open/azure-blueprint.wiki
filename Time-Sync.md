@@ -33,8 +33,6 @@ NOTE: Need to address all components that generate audit records.
 
 Resources deployed by this Azure Blueprint Solution use internal system clocks to generate time stamps for audit records. Internal system clocks are configured to sync with an authoritative time source each hour.
 
- NOTE: Need to address all components that generate audit records.
-
 **AU-8 (1).b: The information system synchronizes the internal system clocks to the authoritative time source when the time difference is greater than an organization-defined time period**
 
-Resources deployed by this Azure Blueprint Solution use internal system clocks to generate time stamps for audit records. Internal system clocks are configured to sync with an authoritative time source each hour.] NOTE: Need to address all components that generate audit records.
+Resources deployed by this Azure Blueprint Solution use internal system clocks to generate time stamps for audit records. Internal system clocks are configured to sync with an authoritative time source each hour.
