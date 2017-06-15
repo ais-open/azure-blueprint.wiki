@@ -13,10 +13,9 @@ Also, read more about [Federal Compliance with OMS](https://docs.microsoft.com/e
 
 **AC-2.g: The organization monitors the use of information system accounts.**  
 
-This Azure Blueprint Solution implements the OMS Security and Audit Solution's Identity and Access Dashboard. This dashboard enable account managers to monitor access and use events on all deployed resources. Read more [here](https://docs.microsoft.com/en-us/azure/operations-management-suite/oms-security-monitoring-resources).
+This Azure Blueprint Solution implements the OMS Security and Audit Solution's Identity and Access Dashboard. This dashboard enables account managers to monitor access and use of events on all deployed resources. Read more [here](https://docs.microsoft.com/en-us/azure/operations-management-suite/oms-security-monitoring-resources).
 
-
-**AC-2 (1): The organization employs automated mechanisms to support the management of information system accounts. The use of automated mechanisms can include, for example: using email or text messaging to automatically notify account managers when users are terminated or transferred; using the information system to monitor account usage; and using telephonic notification to report atypical system account usage.**
+**AC-2 (1): The organization employs automated mechanisms to support the management of information system accounts. The use of automated mechanisms can include, for example: using email or text messaging to automatically notify account managers when users are terminated or transferred; using the information system to monitor account usage, and using telephonic notification to report atypical system account usage.**
 
 This solution employs mechanisms by leveraging an Azure Automation Account to automate manual processes and enforce configurations for virtual machines across information system accounts. The dashboard implemented as a part of this solution also enables account managers to monitor access attempts against deployed resources. This solution can be configured to send alerts when atypical activity is suspected or other predefined events occur.
 
@@ -50,11 +49,12 @@ This Azure Blueprint Solution provides remote access to the information system t
 
 **AU-2.a: The organization determines that the information system is capable of auditing the following events: successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, and system events. For web applications: all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.**
 
-Audit capability for this Azure Blueprint Solution is provided by Microsoft’s Operation Management Suite (OMS).
+Audit capability for this Azure Blueprint Solution is provided by Microsoft’s Operation Management Suite (OMS) in conjunction with the Security and Audit and Log Analytics solutions.
 
-**AU-2.d: The organization determines that the following events are to be audited within the information system: [Assignment: organization-defined audited events (the subset of the auditable events defined in AU-2 a.) along with the frequency of (or situation requiring) auditing for each identified event].**
+**AU-2.d: The organization determines that the following organization-defined audited events (the subset of the auditable events defined in AU-2.a) along with the frequency of (or situation requiring) auditing for each identified event.**
 
-NOTE: For this control, we need to state the subset of events that the audit components are configured to audit. [Audit capability for this Azure Blueprint Solution is configured to audit the following events…]
+Audit capability for this Azure Blueprint Solution is provided by Microsoft’s Operation Management Suite (OMS) in conjunction with the Security and Audit and Log Analytics solutions. OMS is capable of monitoring: successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, and system events. For web applications: all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.
+
 
 **AU-3: The information system generates audit records containing information that establishes what type of event occurred, when the event occurred, where the event occurred, the source of the event, the outcome of the event, and the identity of any individuals or subjects associated with the event.**
 
@@ -74,4 +74,5 @@ Microsoft’s Operation Management Suite (OMS) is used with the Security and Aud
 
 **CM-5 (1): The information system enforces access restrictions and supports auditing of the enforcement actions.**
 
- [NOTE need implementation details; combination of Azure permissions + AD/local account permissions.] (Also see issue #19.)**
+Microsoft’s Operation Management Suite (OMS) is used with the Security and Audit solution and Active Directory to enforce logical access restrictions via security group memberships. Actions performed by these security groups are audited by OMS.
+
