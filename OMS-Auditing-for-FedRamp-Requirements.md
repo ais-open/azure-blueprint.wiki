@@ -16,9 +16,9 @@ AU-6 (3), AU-6 (4), AU-7.a, AU-7.b, AU-7 (1), AU-9 (2), AU-11, AU-12 (1), SC-7.a
 See the deployment templates for [provisioning OMS](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/provisioningAutoAccOMSWorkspace.json) and the [OMS Monitoring Agent](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/provisioningOMSMonitoring.json).
 
 OMS can be configured by the following properties:
-- omsWorkspaceRegion - Azure region of new resource
-- serviceTier - Free, Per-Node, or Standalone [read more...](https://azure.microsoft.com/en-us/pricing/details/log-analytics/?v=17.23h)
-- dataRetention - Auditing retention period. (Not supported; user must update this in OMS settings after deployment to 1 year.)
+- **omsWorkspaceRegion** - Azure region of new resource
+- **serviceTier** - Free, Per-Node (default), or Standalone [read more...](https://azure.microsoft.com/en-us/pricing/details/log-analytics/?v=17.23h) 
+- **dataRetention** - Auditing retention period. (Not supported; user must update this in OMS settings after deployment to 1 year. Default is 36)
 - omsAutomationAccountName - name of new OMS Automation Account
 
 Read more about [Federal Compliance with OMS](https://docs.microsoft.com/en-us/azure/azure-government/documentation-government-plan-compliance).
