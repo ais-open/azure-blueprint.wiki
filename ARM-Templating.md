@@ -85,11 +85,9 @@ Even though I primarily use a mac computer for development work, I still chose t
 
 To deploy your ARM template to azure, follow the instructions provided [here](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-template-deploy). Take note on the different ways you can deploy a template, specifically on how to pass in template parameters as a local or external parameter file. I'll summarize these below:
   1. Login to your Azure account / subscription - this will prompt you with an interactive login
-
-    ```
-    # Azure Gov
-    Add-AzureRmAccount -EnvironmentName AzureUSGovernment
-    ```
+ ```Azure Gov
+  Add-AzureRmAccount -EnvironmentName AzureUSGovernment
+ ```
 
     ```
     # Azure Commercial
