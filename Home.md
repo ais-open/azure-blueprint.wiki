@@ -47,11 +47,11 @@ The architecture includes the following Azure products:
 # **NIST Controls**
 
 ## **Identifier / Authentication Management**
-#### Key Vault Key Management
+#### [Key Vault Key Management](https://github.com/AppliedIS/azure-blueprint/wiki/Key-Vault---Key-Management)
 IA-5.h, IA-5.i, IA-5 (7), SC-12, SC-12 (1), SC-12 (2)
-#### Password Restrictions
+#### [Password Restrictions](https://github.com/AppliedIS/azure-blueprint/wiki/Password-Restrictions)
 IA-5.b, IA-5.e, IA-5 (1).a, IA-5 (1).b, IA-5 (1).c, IA-5 (1).d, IA-5 (1).e, IA-5 (1).f, IA-5 (4), IA-5 (7)
-#### Unique Identifiers
+#### [Unique Identifiers](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers) 
 IA-2, IA-4.d
 
 ## **Account Management**
