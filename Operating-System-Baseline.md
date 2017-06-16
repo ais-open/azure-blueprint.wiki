@@ -5,7 +5,7 @@ CM-5 (3), CM-6.a, CM-6.b, CM-6.d, CM-6 (1), CM-6 (2), CM-7.a, CM-7.b, SC-7 (12),
 
 Baseline configurations for all machines are set through a combination of VM agents, Desired State Config (DSC) configurations, and Custom Script Extensions. 
 
-The Update Management solution from Microsoft Operations Management Suite (OMS) is managing windows update. OMS Monitoring agent extension deployed to all Windows virtual machines and a scheduled scan is performed every 24 hour. Each virtual machine directly connected to your OMS workspace is configured as a Hybrid Runbook Worker to support the patching runbooks. Patching runbook preforms the Microsoft Update or Windows Server Update Services on all Windows virtual machines daily. 
+The Update Management solution from Microsoft Operations Management Suite (OMS) also manages Windows update. The OMS Monitoring agent extension deployed to all Windows virtual machines and a scheduled scan is performed every 24 hours. Each virtual machine is directly connected to the OMS workspace and is configured as a Hybrid Runbook Worker to support the patching runbooks. Patching runbook preforms the Microsoft Update or Windows Server Update Services on all Windows virtual machines daily. 
 
 The Microsoft Operations Management Suite (OMS)'s alerting feature create alerts based on the missing security or other updates.
 
@@ -13,7 +13,7 @@ The Microsoft Operations Management Suite (OMS)'s alerting feature create alerts
 
 **CM-5 (3): The information system prevents the installation of organization-defined software and firmware components without verification that the component has been digitally signed using a certificate that is recognized and approved by the organization. Software and firmware components prevented from installation unless signed with recognized and approved certificates include, for example, software and firmware version updates, patches, service packs, device drivers, and basic input output system (BIOS) updates. Digital signatures and organizational verification of such signatures, is a method of code authentication.**
 
-A group policy object (GPO) is applied to all Windows virtual machines deployed by this Azure Blueprint Solution. The group policy object is using applocker to enforce whitelisting and limit software installation. The Update Management solution in OMS is used to manage windows update. BIOs is not accessible by end users. 
+A group policy object (GPO) is applied to all Windows virtual machines deployed by this Azure Blueprint Solution. The group policy object is using AppLocker to enforce whitelisting and limit software installation. The Update Management solution in OMS is used to manage windows update. BIOs is not accessible by end users. 
 
 **CM-6.a: The organization establishes and documents configuration settings for information technology products employed within the information system using [Assignment: USGCB, CIS, or organizaiton-defined] that reflect the most restrictive mode consistent with operational requirements.**
 
