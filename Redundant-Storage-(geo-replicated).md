@@ -5,9 +5,9 @@ CP-6.a, CP-6.b, CP-6 (1), CP-6 (2)
 
 This Azure Blueprint project ensures storage redundancy by enabling the geo-redundant storage (GRS) on all the storage accounts deployed as part of the infrastructure.
 
-This is achieved by using Standard_GRS storage types for all storage accounts.The setup script can be seen [here](https://github.com/AppliedIS/azure-blueprint/blob/master/azuredeploy.json). 
+This is achieved by using Standard_GRS storage types for all storage accounts. Storage account types for all storage accounts can be configured by editing the default values for storage account types in the parameters section of [azuredeploy.json](https://github.com/AppliedIS/azure-blueprint/blob/master/azuredeploy.json)
 
-To verify if the Storage account is geo-redundant do the below
+To verify if the Storage account is geo-redundant:
 
 1) Login to the Azure Portal
 
