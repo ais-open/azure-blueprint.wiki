@@ -26,6 +26,7 @@ Read more about [Federal Compliance with OMS](https://docs.microsoft.com/en-us/a
 
 ## Compliance Documentation
 
+### FedRamp Requirements
 **AC-2.g: The organization monitors the use of information system accounts.**  
 
 This Azure Blueprint Solution implements the OMS Security and Audit Solution's Identity and Access Dashboard. This dashboard enables account managers to monitor access and use of events on all deployed resources. Read more [here](https://docs.microsoft.com/en-us/azure/operations-management-suite/oms-security-monitoring-resources).
@@ -91,6 +92,7 @@ Microsoft’s Operation Management Suite (OMS) is used with the Security and Aud
 
 Microsoft’s Operation Management Suite (OMS) is used with the Security and Audit solution and Active Directory to enforce logical access restrictions via security group memberships. Actions performed by these security groups are audited by OMS.
 
+### Audit Storage Capacity
 **AU-4: The organization allocates audit record storage capacity in accordance with organization-defined audit record storage requirements.** 
 
 This control is related to AU-11, which requires audit records be retained for 1 year. This is accomplished by offloading audit data to OMS for that retention period. Local audit storage capacity is configured accordingly; OMS audit storage capacity can be configured to retain for a minimum of 1 year. (Also see issue #16.)
