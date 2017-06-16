@@ -26,8 +26,6 @@
 
 [Information Flow Enforcement](https://github.com/AppliedIS/azure-blueprint/wiki/Information-Flow-Enforcement)
 
-[Key Vault Key Management](https://github.com/AppliedIS/azure-blueprint/wiki/Key-Vault-Key-Management)
-
 [OMS Auditing for FedRamp Requirements](https://github.com/AppliedIS/azure-blueprint/wiki/OMS-Auditing-for-FedRamp-Requirements)
 
 [Operating System Baseline](https://github.com/AppliedIS/azure-blueprint/wiki/Operating-System-Baseline)
