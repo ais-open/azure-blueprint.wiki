@@ -6,6 +6,13 @@ SC-2, SC-3, SC-7 (13), SC-7 (21)
 
 Read more about [Network Security Groups](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-nsg)
 
+This solution deploys:
+- 1 NSG for Application Gateway (LBNSG)
+- 1 NSG for JumpBox (MGTNSG)
+- 1 NSG for Primary and Backup Domain Controllers (ADNSG)
+- 1 NSG for SQL Servers and File Share Witness (SQLNSG)
+- 1 NSG for Web Tier (WEBNSG)
+
 ## Compliance Documentation
 **SC-2: The information system separates user functionality (including user interface services) from information system management functionality. Information system management functionality includes, for example, functions necessary to administer databases, network components, workstations, or servers, and typically requires privileged user access.**
 
