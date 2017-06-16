@@ -3,7 +3,7 @@ CM-5 (3), CM-6.a, CM-6.b, CM-6.d, CM-6 (1), CM-6 (2), CM-7.a, CM-7.b, SC-7 (12),
 
 ## Implementation and Configuration 
 
-Baseline configurations for all machines are set through a combination of VM agents, DSC configurations, and Custom Script Extensions. 
+Baseline configurations for all machines are set through a combination of VM agents, Desired State Config (DSC) configurations, and Custom Script Extensions. 
 
 The Update Management solution from Microsoft Operations Management Suite (OMS) is managing windows update. OMS Monitoring agent extension deployed to all Windows virtual machines and a scheduled scan is performed every 24 hour. Each virtual machine directly connected to your OMS workspace is configured as a Hybrid Runbook Worker to support the patching runbooks. Patching runbook preforms the Microsoft Update or Windows Server Update Services on all Windows virtual machines daily. 
 
@@ -29,11 +29,11 @@ NOTE: For consideration: https://docs.microsoft.com/en-us/windows/device-securit
 
 **CM-6.d: The organization monitors and controls changes to the configuration settings in accordance with organizational policies and procedures.**
 
-[This Azure Blueprint Solution deploys Azure Automation DSC. Automation DSC aligns machine configurations with a specific organization-defined configuration.]
+This Azure Blueprint Solution deploys Azure Automation DSC. Automation DSC aligns machine configurations with a specific organization-defined configuration.
 
 **CM-6 (1): The organization employs automated mechanisms to centrally manage, apply, and verify configuration settings for [Assignment: organization-defined information system components].**
 
-[This Azure Blueprint Solution deploys Azure Automation DSC. Automation DSC aligns machine configurations with a specific organization-defined configuration and continually monitors for changes.]
+This Azure Blueprint Solution deploys Azure Automation DSC. Automation DSC aligns machine configurations with a specific organization-defined configuration and continually monitors for changes.
 
 **CM-6 (2): The organization employs [Assignment: organization-defined security safeguards] to respond to unauthorized changes to [Assignment: organization-defined configuration settings].**
 
