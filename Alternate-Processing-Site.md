@@ -2,7 +2,7 @@
 CP-7.a, CP-7.b, CP-7.c, CP-7 (1), CP-7 (3)
 
 # Implementation and Configuration
-Azure Site Recovery Services for Azure Government only works for On-Premise machines and not Azure VMs.  
+Azure Site Recovery Services in Azure Government only works for On-Premise machines and not Azure VMs.  
 
 To configure an alternate processing site configuration you will need to:
 1. Deploy two identical solutions (from this repository) in two different regions. 
