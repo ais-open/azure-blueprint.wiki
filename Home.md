@@ -48,4 +48,30 @@ The architecture includes the following Azure products:
 In alphabetical order here are the different areas addressed in this solution and the related NIST controls covered.
 
 ## Account Management Principals
-**NIST Controls: **AC-2 (3), AC-7.a, AC-7.b, AC-8.a, AC-8.b, AC-10, AC-11.a, AC-11.b, AC-11 (1), AC-12, AC-12 (1).a, AC-12 (1).b, IA-4.e
+**NIST Controls:** AC-2 (3), AC-7.a, AC-7.b, AC-8.a, AC-8.b, AC-10, AC-11.a, AC-11.b, AC-11 (1), AC-12, AC-12 (1).a, AC-12 (1).b, IA-4.e
+## Alternate Processing Site
+**NIST Controls:** CP-7.a, CP-7.b, CP-7.c, CP-7 (1), CP-7 (3)
+## Anti Malware
+**NIST Controls:** SI-3.a, SI-3.b, SI-3.c, SI-3 (1), SI-3 (2), SI-3 (7)
+## Application Configuration (e.g. SQL Server)
+**NIST Controls:** CM-6.b, CM-7.a, CM-7.b, SC-28 (1)
+## Audit Protection Against Altering Records and Purging
+**NIST Controls:** AU-9, AU-9 (3)
+## Auditing System Failure
+**NIST Controls:** AU-5.a, AU-5.b, AU-5 (2)
+## Backup
+**NIST Controls:** CP-9.a, CP-9.b, CP-9.d, CP-9 (5)
+## Boundary Protection
+**NIST Controls:** AC-17 (3), SC-5, SC-7.a, SC-7.b, SC-7.c, SC-7 (3), SC-7 (5), SC-7 (11), SC-7 (12)
+## Communication Protection
+**NIST Controls:** AC-17 (2), SC-8, SC-8 (1), SC-23, SC-23 (1), SC-23 (3)
+## Establish User Account Types
+**NIST Controls:** AC-2.a
+## ExpressRoute (premium v2 feature)
+**NIST Controls:** AC-17 (3), SC-7 (3)
+## Information at Rest
+**NIST Controls:** SC-28, SC-28 (1)
+## Information Flow Enforcement
+**NIST Controls:** AC-4
+## Information Flow Enforcement
+**NIST Controls:**
