@@ -24,9 +24,9 @@ To verify that the Key Vault integration is enabled follow the steps below:
 
 Login to the SQL Server VM and connect to the SSMS
 
-a)Check Security --> Credentials. The newly added credential should be visible in the Credentials 
+a) Check Security --> Credentials. The newly added credential should be visible in the Credentials 
 
-b)Check Security --> Cryptographic Providers. The entry for the addition of the Azure Key Vault is present here.
+b) Check Security --> Cryptographic Providers. The entry for the addition of the Azure Key Vault is present here.
 
 ## Compliance Documentation
 
