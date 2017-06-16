@@ -2,7 +2,7 @@ This Azure Blueprint solution automatically deploys a multi-tier web application
 
 ## Architecture
 
-***
+----
 
 This solution deploys a notional architecture for a web application with a database backend. The architecture includes a web tier, data tier, Active Directory infrastructure, application gateway and load balancer. Virtual machines deployed to the web and data tiers are configured in an availability set and SQL Servers are configured in an Always On availability group for high availability. A management jumpbox (bastion host) provides a secure connection for administrators to access deployed resources.
 
