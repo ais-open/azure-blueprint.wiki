@@ -6,7 +6,7 @@ CM-6.b, CM-7.a, CM-7.b, SC-28 (1)
 As part of the Application Configuration, the Azure Key Vault Integration feature for the Sql Server Configuration is enabled.
 This feature is used to register the Azure Key Vault and the credentials to the SQL Server. This can later be used to create Asymmetric keys in the Azure Key vault and use the keys to encrypt the databases.
 
-You can view the script [here](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/preparingSqlServer.json#L163). 
+You can view the configuration [here](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/preparingSqlServer.json#L163). 
 You can configure the parameters:
 
 a) Key Vault Url
@@ -18,7 +18,7 @@ c) Principal Secret
 d) Credential Name
 
 
-This feature can be enabled using the 'SQL Server Configuration' tab on the Iaas SQL VM or using Powershell by installing the IaaS extension.
+This feature can be enabled using the 'SQL Server Configuration' tab on the Iaas SQL VM or using Powershell to install the IaaS extension.
 
 To verify that the Key Vault integration is enabled follow the steps below:
 
