@@ -115,4 +115,17 @@ Managed access controls are used to protect audit information and tools from una
 
 Logical access controls are used to protect audit information and tools within this Azure Blueprint Solution from unauthorized access, modification, and deletion. Azure Active Directory enforces approved logical access using Active Directory policies and role-based group memberships. The ability to view audit information and use auditing tools is limited to users that require these permissions. Azure Active Directory restricts the management of audit functionality to members of the appropriate security groups. Only personnel with a specific need to access the management of audit functionality are granted these permissions.
 
+### Offload to Log Analytics
+
+**AU-11: The organization retains audit records for [Assignment: at least one year] to provide support for after-the-fact investigations of security incidents and to meet regulatory and organizational information retention requirements.**
+ 
+This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provides monitoring services for OMS by collecting data from managed resources into a central repository. Once collected, the data retained for one year per Log Analytics configuration (Also see issue #11).
+
+**AU-12 (1): The information system compiles audit records from all network, data storage, and computing devices into a system-wide audit trail that is time-correlated to within an organization-defined level of tolerance for the relationship between time stamps of individual records in the audit trail. 
+
+This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provides monitoring services for OMS by collecting data from managed resources into a central repository. Audit record time stamps are not altered, therefore the audit trail is time-correlated.
+
+**SC-7.a: The information system monitors and controls communications at the external boundary of the system and at key internal boundaries within the system.**
+
+This Azure Blueprint Solution deploys an Application Gateway, load balancer, and configures network security group rules to control commutations at external boundaries and between internal subnets. Application Gateway, load balancer, and network security group event and diagnostic logs are collected by OMS Log Analytics to allow customer monitoring. (Also see issue #31.)
 
