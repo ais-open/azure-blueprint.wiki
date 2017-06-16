@@ -55,21 +55,21 @@ IA-5.b, IA-5.e, IA-5 (1).a, IA-5 (1).b, IA-5 (1).c, IA-5 (1).d, IA-5 (1).e, IA-5
 IA-2, IA-4.d
 
 ## **Account Management**
-#### Account Management Principals
+#### [Account Management Principals](https://github.com/AppliedIS/azure-blueprint/wiki/Account-Management-Principals)
 AC-2 (3), AC-7.a, AC-7.b, AC-8.a, AC-8.b, AC-10, AC-11.a, AC-11.b, AC-11 (1), AC-12, AC-12 (1).a, AC-12 (1).b, IA-4.e
-#### Establish User Account Types
+#### [Establish User Account Types](https://github.com/AppliedIS/azure-blueprint/wiki/Establish-User-Account-Types)
 AC-2.a
-#### Role Based Access Control
+#### [Role Based Access Control](https://github.com/AppliedIS/azure-blueprint/wiki/Role-Based-Access-Control)
 AC-2 (7).a, AC-3, AC-6, AC-6 (8), AC-6 (10), AU-6 (7), AU-9, AU-9 (4), AU-12 (3), CM-5
 
 ## **Configuration Management**
-#### Patching
+#### [Patching](https://github.com/AppliedIS/azure-blueprint/wiki/Patching)
 SI-2.a, SI-2.c, SI-2 (1), SI-2 (2)
-#### Application Configuration (e.g. SQL Server)
+#### [Application Configuration (e.g. SQL Server)](https://github.com/AppliedIS/azure-blueprint/wiki/Application-Configuration-(e.g-SQL-server))
 CM-6.b, CM-7.a, CM-7.b, SC-28 (1)
-#### Anti Malware
+#### [Anti Malware](https://github.com/AppliedIS/azure-blueprint/wiki/Anti-Malware)
 SI-3.a, SI-3.b, SI-3.c, SI-3 (1), SI-3 (2), SI-3 (7)
-#### Operating System Baseline
+#### [Operating System Baseline](https://github.com/AppliedIS/azure-blueprint/wiki/Operating-System-Baseline)
 CM-5 (3), CM-6.a, CM-6.b, CM-6.d, CM-6 (1), CM-6 (2), CM-7.a, CM-7.b, SC-7 (12), SI-2.c
 
 ## **Communications Protection**
