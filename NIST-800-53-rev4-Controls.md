@@ -3,7 +3,7 @@ This Azure Blueprint Solution implements patterns and architecture to meet a sub
 *Note:  You can find NIST's definitions of these and more [here](https://nvd.nist.gov/800-53/Rev4)
 
 #### Control Families
-AC - Access Control 
+AC - Access Control  
 AU - Audit and Accountability
 AT - Awareness and Training
 CM - Configuration Management
