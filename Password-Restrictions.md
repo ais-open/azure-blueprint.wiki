@@ -21,12 +21,11 @@ Restrictions applied:
 - Password strength enforcement
 - [RDP connection encryption (high)](https://technet.microsoft.com/en-us/library/ff458357.aspx)
 
-### Initial Admin Account
+### Initial admin user accounts.
 - Configurations to initial admin account password restrictions can be made in [checkPassword.ps1](https://github.com/AppliedIS/azure-blueprint/blob/master/checkPassword.ps1).
 
 \* Password change entropy is not applied
 
-### Initial admin user accounts.
 - Complexity (14 char. length, at least one of each: upper case, lower case, number, special char.)
 - No blank passwords
 - No spaces
