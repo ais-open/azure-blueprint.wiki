@@ -6,6 +6,15 @@ Account management principals are set by applying an operating system policy to 
 
 You can view and configure the script [here](https://github.com/AppliedIS/azure-blueprint/blob/master/postdeploy/accountmanagementprincipals.ps1).
 
+For all accounts (e.g OS-level, RDP, Azure Portal) the following are applied:
+
+ - Automatic disable of temporary accounts, inactive accounts
+ - Inactivity logout / session termination
+ - Unsuccessful login attempts
+ - System use notification
+ - Concurrent session control
+ - Session lock, termination
+
 ## Compliance Documentation
 
 **AC-2 (3): The information system automatically disables inactive accounts after 35 days for user accounts.**
