@@ -90,15 +90,18 @@ To deploy your ARM template to azure, follow the instructions provided [here](ht
     # Azure Gov
     Add-AzureRmAccount -EnvironmentName AzureUSGovernment
     ```
+
     ```
     # Azure Commercial
     Add-AzureRmAccount
     ```
+
   2. Create a resource group
 
     ```
     New-AzureRmResourceGroup -Name ExampleResourceGroup -Location "West US"
     ```
+
   3. Deploy template to resource group
 
     ```
