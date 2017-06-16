@@ -7,7 +7,7 @@ As part of this solution, users can only access machines inside a Virtual Networ
 
 ## Compliance Documentation
 
-**AC-17 (3): The information system routes all remote accesses through [Assignment: organization-defined number] managed network access control points.**
+**AC-17 (3): The information system routes all remote accesses through one managed network access control points.**
 
 This Azure Blueprint Solution deploys two public IP addresses: one associated with the Application Gateway and one associated with the management bastion host / jumpbox. Remote access outside the VPN is only permitted to through these public IP's.
 
