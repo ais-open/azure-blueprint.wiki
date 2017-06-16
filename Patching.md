@@ -2,6 +2,7 @@
 SI-2.a, SI-2.c, SI-2 (1), SI-2 (2)
 
 ## Implementation and Configuration
+This Azure Blueprint Solution implements these Patching based controls using a combination of Microsoft Operating Management Suite (OMS) and Windows Update Service.  Collectively with these two capabilities turned on within the solution the security controls for this group are all addressed.
 
 ## Compliance Documentation
 
