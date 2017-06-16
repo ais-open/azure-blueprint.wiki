@@ -5,6 +5,9 @@ AC-2.g, AC-2 (1), AC-2 (4), AC-2 (7).b, AC-2 (12).a, AC-2 (12).b, AC-6 (9), AC-1
 ##### Audit Storage Capacity
 AU-4, AU-4 (1), AU-5 (1), AU-11
 
+##### Restrictions on audit configuration / tools (who can configure / view)
+ AU-9, AU-9 (3)
+
 ## Implementation and Configuration
 
 See the deployment templates for [provisioning OMS](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/provisioningAutoAccOMSWorkspace) and the [OMS Monitoring Agent](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/pprovisioningOMSMonitoring.json).
@@ -13,6 +16,7 @@ Also, read more about [Federal Compliance with OMS](https://docs.microsoft.com/e
 
 ## Known Issues
 
+- Auditing retention period must be set manually after deployment to 1 year. Automatic configuration through ARM template is unavailable. 
 
 ## Compliance Documentation
 
