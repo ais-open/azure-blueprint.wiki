@@ -2,7 +2,10 @@
 SC-2, SC-3, SC-7 (13), SC-7 (21)
 
 ## Implementation and Configuration
- See the configuration for [Network Security Groups](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/virtualNetworkNSG.json) deployed with this solution.
+
+This Azure Blueprint Solution deploys resources in an architecture with a separate web subnet, database subnet, Active Directory subnet, and management subnet inside of a virtual network. Subnets are logically separated by network security group rules applied to the individual subnets to restrict traffic between subnets to only that necessary for system and management functionality.
+
+See the configuration for [Network Security Groups](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/virtualNetworkNSG.json) deployed with this solution.
 
 Organizations can configure Network Security groups by editing the file above using [this documentation](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-nsg) as a guide.
 
