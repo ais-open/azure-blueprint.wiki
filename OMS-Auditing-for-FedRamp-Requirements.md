@@ -8,6 +8,9 @@ AU-4, AU-4 (1), AU-5 (1), AU-11
 ##### Restrictions on audit configuration / tools (who can configure / view)
  AU-9, AU-9 (3)
 
+#### Offload to Log Analytics
+AU-6 (3), AU-6 (4), AU-7.a, AU-7.b, AU-7 (1), AU-9 (2), AU-11, AU-12 (1), SC-7.a
+
 ## Implementation and Configuration
 
 See the deployment templates for [provisioning OMS](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/provisioningAutoAccOMSWorkspace.json) and the [OMS Monitoring Agent](https://github.com/AppliedIS/azure-blueprint/blob/master/nestedtemplates/provisioningOMSMonitoring.json).
@@ -109,6 +112,8 @@ Microsoft’s Operation Management Suite (OMS) is used with the Security and Aud
 
 This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provides monitoring services for OMS by collecting data from managed resources into a central repository. Once collected, the data retained for one year per Log Analytics configuration (Also see issue #16.)
 
+### Restrictions on audit configuration / tools (who can configure / view)
+
 **AU-9: The information system protects audit information and audit tools from unauthorized access, modification, and deletion.**
 
 Managed access controls are used to protect audit information and tools from unauthorized access, modification, and deletion. Azure Active Directory enforces approved logical access to users using a layer approach of access authorizations and logical controls using Active Directory policies, and role-based group memberships. The ability to view audit information and use auditing tools is limited to users that require these permissions.(Also see issues #14, #19.)
@@ -130,4 +135,28 @@ This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provid
 **SC-7.a: The information system monitors and controls communications at the external boundary of the system and at key internal boundaries within the system.**
 
 This Azure Blueprint Solution deploys an Application Gateway, load balancer, and configures network security group rules to control commutations at external boundaries and between internal subnets. Application Gateway, load balancer, and network security group event and diagnostic logs are collected by OMS Log Analytics to allow customer monitoring. (Also see issue #31.)
+
+**AU-9 (2): The information system backs up audit records at least weekly onto a physically different system or system component than the system or component being audited.**
+
+This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provides monitoring services for OMS by collecting data from managed resources into a central repository that is separate from the components being audited. Data is collected by OMS in near real-time.
+
+**AU-7.b: The information system provides an audit reduction and report generation capability that does not alter the original content or time ordering of audit records.**
+
+This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provides monitoring services for OMS by collecting data from managed resources into a central repository. The content and time ordering of audit records are not altered.
+
+**AU-7 (1): The information system provides the capability to process audit records for events of interest based on organization-defined audit fields within audit records.**
+ 
+This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provides monitoring services for OMS by collecting data from managed resources into a central repository. Once collected, the data is available for alerting, analysis, and export. Log Analytics includes a powerful query language to extract data stored in the repository.
+
+**AU-7.a: The information system provides an audit reduction and report generation capability that supports on-demand audit review, analysis, and reporting requirements and after-the-fact investigations of security incidents.**
+
+This Azure Blueprint Solution implements OMS Log Analytics. Log Analytics provides monitoring services for OMS by collecting data from managed resources into a central repository. Once collected, the data is available for alerting, analysis, and export.
+
+**AU-6 (3): The organization analyzes and correlates audit records across different repositories to gain organization-wide situational awareness.**
+
+This Azure Blueprint Solution implements OMS Log Analytics to centralize audit data across deployed resources, supporting organization-wide situational awareness.
+
+**AU-6 (4): The information system provides the capability to centrally review and analyze audit records from multiple components within the system.**
+
+This Azure Blueprint Solution implements OMS Log Analytics to centralize audit data across deployed resources, supporting centralized review, analysis, and reporting.
 
