@@ -8,7 +8,7 @@ AU-4, AU-4 (1), AU-5 (1), AU-11
 ##### Restrictions on audit configuration / tools (who can configure / view)
  AU-9, AU-9 (3)
 
-#### Offload to Log Analytics
+##### Offload to Log Analytics
 AU-6 (3), AU-6 (4), AU-7.a, AU-7.b, AU-7 (1), AU-9 (2), AU-11, AU-12 (1), SC-7.a
 
 ## Implementation and Configuration
