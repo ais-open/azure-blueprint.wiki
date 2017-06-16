@@ -20,15 +20,15 @@
 
 [Establish User Account Types](https://github.com/AppliedIS/azure-blueprint/wiki/Establish-User-Account-Types)
 
-[ExpressRoute (premium v2 feature)](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
+[ExpressRoute (premium v2 feature)](https://github.com/AppliedIS/azure-blueprint/wiki/ExpressRoute-(premium---v2-feature))
 
-[Information at Rest](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
+[Information at Rest](https://github.com/AppliedIS/azure-blueprint/wiki/Information-at-Rest)
 
-[Information Flow Enforcement](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
+[Information Flow Enforcement](https://github.com/AppliedIS/azure-blueprint/wiki/Information-Flow-Enforcement)
 
-[Key Vault Key Management](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
+[Key Vault Key Management](https://github.com/AppliedIS/azure-blueprint/wiki/Key-Vault-Key-Management)
 
-[OMS Auditing for FedRamp Requirements](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
+[OMS Auditing for FedRamp Requirements](https://github.com/AppliedIS/azure-blueprint/wiki/OMS-Auditing-for-FedRamp-Requirements)
 
 [Operating System Baseline](https://github.com/AppliedIS/azure-blueprint/wiki/Operating-System-Baseline)
 
