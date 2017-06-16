@@ -3,6 +3,7 @@
 AC-17 (2), SC-8, SC-8 (1), SC-23, SC-23 (1), SC-23 (3)
 
 ## Implementation and Configuration
+This Azure Blueprint Solution uses Application Gateway in Web Application Firewall Mode to secure traffic going in and out of the architecture.  The solution enforces ssl/tls tunneling to be used with all external to the Architecture traffic.
 
 ## Compliance Documentation
 
