@@ -1,10 +1,10 @@
 [Home](https://github.com/AppliedIS/azure-blueprint/wiki/Home)
 
-[Account Management Principals](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
+[Account Management Principals](https://github.com/AppliedIS/azure-blueprint/wiki/Account-Management-Principals)
 
-[Alternate Processing Site](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
+[Alternate Processing Site](https://github.com/AppliedIS/azure-blueprint/wiki/Alternate-Processing-Site)
 
-[Anti Malware](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
+[Anti Malware](https://github.com/AppliedIS/azure-blueprint/wiki/Anti-Malware)
 
 [Application Configuration (e.g SQL server)](https://github.com/AppliedIS/azure-blueprint/wiki/Unique-Identifiers)
 
