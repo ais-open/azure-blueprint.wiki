@@ -73,5 +73,25 @@ In alphabetical order here are the different areas addressed in this solution an
 **NIST Controls:** SC-28, SC-28 (1)
 ## Information Flow Enforcement
 **NIST Controls:** AC-4
-## Information Flow Enforcement
-**NIST Controls:**
+## Key Vault Key Management
+**NIST Controls:** IA-5.h, IA-5.i, IA-5 (7), SC-12, SC-12 (1), SC-12 (2)
+## OMS Auditing for FedRAMP Requirements
+**NIST Controls:** FedRamp Requirements - AC-2.g, AC-2 (1), AC-2 (4), AC-2 (7).b, AC-2 (12).a, AC-2 (12).b, AC-6 (9), AC-17 (1), AU-2.a, AU-2.d, AU-3, AU-12.a, AU-12.b, AU-12.c, CM-5 (1), Audit Storage Capacity - AU-4, AU-4 (1), AU-5 (1), AU-11, Restrictions on audit configuration / tools (who can configure / view) - AU-9, AU-9 (3), Offload to Log Analytics - AU-6 (3), AU-6 (4), AU-7.a, AU-7.b, AU-7 (1), AU-9 (2), AU-11, AU-12 (1), SC-7.a
+## Operating System Baseline
+**NIST Controls:** CM-5 (3), CM-6.a, CM-6.b, CM-6.d, CM-6 (1), CM-6 (2), CM-7.a, CM-7.b, SC-7 (12), SI-2.c
+## Partitioning
+**NIST Controls:** SC-2, SC-3, SC-7 (13), SC-7 (21)
+## Password Restrictions
+**NIST Controls:** IA-5.b, IA-5.e, IA-5 (1).a, IA-5 (1).b, IA-5 (1).c, IA-5 (1).d, IA-5 (1).e, IA-5 (1).f, IA-5 (4), IA-5 (7)
+## Patching
+**NIST Controls:** SI-2.a, SI-2.c, SI-2 (1), SI-2 (2)
+## Geo Redundant - Geo Replicated
+**NIST Controls:** CP-6.a, CP-6.b, CP-6 (1), CP-6 (2)
+## Role Based Access Control
+**NIST Controls:** AC-2 (7).a, AC-3, AC-6, AC-6 (8), AC-6 (10), AU-6 (7), AU-9, AU-9 (4), AU-12 (3), CM-5
+## SQL Transaction Recovery
+**NIST Controls:** CP-10 (2)
+## Time Sync
+**NIST Controls:** AU-8.a, AU-8.b, AU-8 (1).a, AU-8 (1).b
+## Unique Identifiers
+**NIST Controls:** IA-2, IA-4.d
