@@ -85,6 +85,7 @@ Even though I primarily use a mac computer for development work, I still chose t
 
 To deploy your ARM template to azure, follow the instructions provided [here](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-template-deploy). Take note on the different ways you can deploy a template, specifically on how to pass in template parameters as a local or external parameter file. I'll summarize these below:
   1. Login to your Azure account / subscription - this will prompt you with an interactive login
+
     ```
     # Azure Gov
     Add-AzureRmAccount -EnvironmentName AzureUSGovernment
@@ -94,22 +95,27 @@ To deploy your ARM template to azure, follow the instructions provided [here](ht
     Add-AzureRmAccount
     ```
   2. Create a resource group
+
     ```
     New-AzureRmResourceGroup -Name ExampleResourceGroup -Location "West US"
     ```
   3. Deploy template to resource group
+
     ```
     # Deploy using a local template and parameter file
     New-AzureRmResourceGroupDeployment -Name ExampleDeployment -ResourceGroupName ExampleResourceGroup -TemplateFile c:\MyTemplates\example.json -TemplateParameterFile c:\MyTemplates\example.params.json
     ```
+
     ```
     # Deploy with a local template file and inline parameters
     New-AzureRmResourceGroupDeployment -Name ExampleDeployment -ResourceGroupName ExampleResourceGroup -TemplateFile <PathToTemplate> -myParameterName "parameterValue"
     ```
+
     ```
     # Deploy with an external template and parameter file
     New-AzureRmResourceGroupDeployment -Name ExampleDeployment -ResourceGroupName ExampleResourceGroup -TemplateUri <LinkToTemplate> -TemplateParameterUri https://raw.githubusercontent.com/exampleuser/MyTemplates/master/example.params.json
     ```
+
 The parameter file mentioned in the steps above is just be another JSON template file that contains the name and value of the parameter you want to deploy your template with. Check out Azure's Github page for [quickstart templates](https://github.com/Azure/azure-quickstart-templates) to see examples of these parameter files.
 
 We want to focus on the last method described above where we deploy our infrastructure with an externally linked template and parameter template. This is important because this consolidates our deployment configuration to a single file of parameters. This gives us some flexibility if we want to deploy several environments of the same infrastructure with different configurations. The other alternative would be to use inline parameters. However, with more complex infrastructure patterns, using inline parameters would make your scripts less readable and harder to execute because of the large number of parameters involved.
