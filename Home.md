@@ -84,10 +84,14 @@ AU-9, AU-9 (3)
 #### Auditing System Failure
 AU-5.a, AU-5.b, AU-5 (2)
 #### OMS Auditing for FedRAMP Requirements 
-##### FedRamp Requirements - AC-2.g, AC-2 (1), AC-2 (4), AC-2 (7).b, AC-2 (12).a, AC-2 (12).b, AC-6 (9), AC-17 (1), AU-2.a, AU-2.d, AU-3, AU-12.a, AU-12.b, AU-12.c, CM-5 (1)
-##### Audit Storage Capacity - AU-4, AU-4 (1), AU-5 (1), AU-11
-##### Restrictions on audit configuration / tools (who can configure / view) - AU-9, AU-9 (3)
-##### Offload to Log Analytics - AU-6 (3), AU-6 (4), AU-7.a, AU-7.b, AU-7 (1), AU-9 (2), AU-11, AU-12 (1), SC-7.a
+##### FedRamp Requirements
+AC-2.g, AC-2 (1), AC-2 (4), AC-2 (7).b, AC-2 (12).a, AC-2 (12).b, AC-6 (9), AC-17 (1), AU-2.a, AU-2.d, AU-3, AU-12.a, AU-12.b, AU-12.c, CM-5 (1)
+##### Audit Storage Capacity
+AU-4, AU-4 (1), AU-5 (1), AU-11
+##### Restrictions on audit configuration / tools (who can configure / view)
+AU-9, AU-9 (3)
+##### Offload to Log Analytics
+AU-6 (3), AU-6 (4), AU-7.a, AU-7.b, AU-7 (1), AU-9 (2), AU-11, AU-12 (1), SC-7.a
 #### Time Sync
 AU-8.a, AU-8.b, AU-8 (1).a, AU-8 (1).b
 
