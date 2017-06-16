@@ -30,7 +30,7 @@ b) Check Security --> Cryptographic Providers. The entry for the addition of the
 
 ## Compliance Documentation
 
-**CM-6.b: The organization implements the configuration settings. 
+**CM-6.b: The organization implements the configuration settings.** 
 
 A configuration-controlled group policy object (GPO) is maintained for all customer-controlled Windows machines within Azure. This group policy object is established, in addition to other configuration resources, to document and ensure consistent implementation of configuration settings.
 
