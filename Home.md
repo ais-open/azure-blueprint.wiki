@@ -48,70 +48,70 @@ The architecture includes the following Azure products:
 
 ## **Identifier / Authentication Management**
 #### Key Vault Key Management
-**NIST Controls:** IA-5.h, IA-5.i, IA-5 (7), SC-12, SC-12 (1), SC-12 (2)
+IA-5.h, IA-5.i, IA-5 (7), SC-12, SC-12 (1), SC-12 (2)
 #### Password Restrictions
-**NIST Controls:** IA-5.b, IA-5.e, IA-5 (1).a, IA-5 (1).b, IA-5 (1).c, IA-5 (1).d, IA-5 (1).e, IA-5 (1).f, IA-5 (4), IA-5 (7)
+IA-5.b, IA-5.e, IA-5 (1).a, IA-5 (1).b, IA-5 (1).c, IA-5 (1).d, IA-5 (1).e, IA-5 (1).f, IA-5 (4), IA-5 (7)
 #### Unique Identifiers
-**NIST Controls:** IA-2, IA-4.d
+IA-2, IA-4.d
 
 ## **Account Management**
 #### Account Management Principals
-**NIST Controls:** AC-2 (3), AC-7.a, AC-7.b, AC-8.a, AC-8.b, AC-10, AC-11.a, AC-11.b, AC-11 (1), AC-12, AC-12 (1).a, AC-12 (1).b, IA-4.e
+AC-2 (3), AC-7.a, AC-7.b, AC-8.a, AC-8.b, AC-10, AC-11.a, AC-11.b, AC-11 (1), AC-12, AC-12 (1).a, AC-12 (1).b, IA-4.e
 #### Establish User Account Types
-**NIST Controls:** AC-2.a
+AC-2.a
 #### Role Based Access Control
-**NIST Controls:** AC-2 (7).a, AC-3, AC-6, AC-6 (8), AC-6 (10), AU-6 (7), AU-9, AU-9 (4), AU-12 (3), CM-5
+AC-2 (7).a, AC-3, AC-6, AC-6 (8), AC-6 (10), AU-6 (7), AU-9, AU-9 (4), AU-12 (3), CM-5
 
 ## **Configuration Management**
 #### Patching
-**NIST Controls:** SI-2.a, SI-2.c, SI-2 (1), SI-2 (2)
+SI-2.a, SI-2.c, SI-2 (1), SI-2 (2)
 #### Application Configuration (e.g. SQL Server)
-**NIST Controls:** CM-6.b, CM-7.a, CM-7.b, SC-28 (1)
+CM-6.b, CM-7.a, CM-7.b, SC-28 (1)
 #### Anti Malware
-**NIST Controls:** SI-3.a, SI-3.b, SI-3.c, SI-3 (1), SI-3 (2), SI-3 (7)
+SI-3.a, SI-3.b, SI-3.c, SI-3 (1), SI-3 (2), SI-3 (7)
 #### Operating System Baseline
-**NIST Controls:** CM-5 (3), CM-6.a, CM-6.b, CM-6.d, CM-6 (1), CM-6 (2), CM-7.a, CM-7.b, SC-7 (12), SI-2.c
+CM-5 (3), CM-6.a, CM-6.b, CM-6.d, CM-6 (1), CM-6 (2), CM-7.a, CM-7.b, SC-7 (12), SI-2.c
 
 ## **Communications Protection**
 #### Communication Protection
-**NIST Controls:** AC-17 (2), SC-8, SC-8 (1), SC-23, SC-23 (1), SC-23 (3)
+AC-17 (2), SC-8, SC-8 (1), SC-23, SC-23 (1), SC-23 (3)
 #### ExpressRoute (premium v2 feature)
-**NIST Controls:** AC-17 (3), SC-7 (3)
+AC-17 (3), SC-7 (3)
 
 ## **Auditing**
 #### Audit Protection Against Altering Records and Purging
-**NIST Controls:** AU-9, AU-9 (3)
+AU-9, AU-9 (3)
 #### Auditing System Failure
-**NIST Controls:** AU-5.a, AU-5.b, AU-5 (2)
+AU-5.a, AU-5.b, AU-5 (2)
 #### OMS Auditing for FedRAMP Requirements 
 ##### FedRamp Requirements - AC-2.g, AC-2 (1), AC-2 (4), AC-2 (7).b, AC-2 (12).a, AC-2 (12).b, AC-6 (9), AC-17 (1), AU-2.a, AU-2.d, AU-3, AU-12.a, AU-12.b, AU-12.c, CM-5 (1)
 ##### Audit Storage Capacity - AU-4, AU-4 (1), AU-5 (1), AU-11
 ##### Restrictions on audit configuration / tools (who can configure / view) - AU-9, AU-9 (3)
 ##### Offload to Log Analytics - AU-6 (3), AU-6 (4), AU-7.a, AU-7.b, AU-7 (1), AU-9 (2), AU-11, AU-12 (1), SC-7.a
 #### Time Sync
-**NIST Controls:** AU-8.a, AU-8.b, AU-8 (1).a, AU-8 (1).b
+AU-8.a, AU-8.b, AU-8 (1).a, AU-8 (1).b
 
 ## **Encryption**
 #### Information at Rest
-**NIST Controls:** SC-28, SC-28 (1)
+SC-28, SC-28 (1)
 
 ## **Resilient Architecture** 
 #### Alternate Processing Site
-**NIST Controls:** CP-7.a, CP-7.b, CP-7.c, CP-7 (1), CP-7 (3)
+CP-7.a, CP-7.b, CP-7.c, CP-7 (1), CP-7 (3)
 #### Backup
-**NIST Controls:** CP-9.a, CP-9.b, CP-9.d, CP-9 (5)
+CP-9.a, CP-9.b, CP-9.d, CP-9 (5)
 #### Geo Redundant - Geo Replicated
-**NIST Controls:** CP-6.a, CP-6.b, CP-6 (1), CP-6 (2)
+CP-6.a, CP-6.b, CP-6 (1), CP-6 (2)
 #### SQL Transaction Recovery
-**NIST Controls:** CP-10 (2)
+CP-10 (2)
 
 ## **Secure Architecture**
 #### Boundary Protection
-**NIST Controls:** AC-17 (3), SC-5, SC-7.a, SC-7.b, SC-7.c, SC-7 (3), SC-7 (5), SC-7 (11), SC-7 (12)
+AC-17 (3), SC-5, SC-7.a, SC-7.b, SC-7.c, SC-7 (3), SC-7 (5), SC-7 (11), SC-7 (12)
 ## Information Flow Enforcement
-**NIST Controls:** AC-4
+AC-4
 #### Partitioning
-**NIST Controls:** SC-2, SC-3, SC-7 (13), SC-7 (21)
+SC-2, SC-3, SC-7 (13), SC-7 (21)
 
 
 
