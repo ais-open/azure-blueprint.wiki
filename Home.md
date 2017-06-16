@@ -44,3 +44,8 @@ The architecture includes the following Azure products:
 * **Operations Management Suite**
 	- (1) OMS Workspace
 
+NIST Controls Covered
+In alphabetical order here are the different areas addressed in this solution and the related NIST controls covered.
+
+**Account Management Principals**
+NIST Controls: AC-2 (3), AC-7.a, AC-7.b, AC-8.a, AC-8.b, AC-10, AC-11.a, AC-11.b, AC-11 (1), AC-12, AC-12 (1).a, AC-12 (1).b, IA-4.e
