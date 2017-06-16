@@ -36,6 +36,8 @@
 
 [Patching](https://github.com/AppliedIS/azure-blueprint/wiki/Patching)
 
+[Redundant Storage - Geo Replicated](https://github.com/AppliedIS/azure-blueprint/wiki/Redundant-Storage-(geo-replicated))
+
 [Role Based Access Control](https://github.com/AppliedIS/azure-blueprint/wiki/Role-Based-Access-Control)
 
 [SQL Transaction Recovery](https://github.com/AppliedIS/azure-blueprint/wiki/SQL-Transaction-Recovery)
